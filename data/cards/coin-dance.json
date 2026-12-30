@@ -1,0 +1,30 @@
+{
+  "id": "coin-dance",
+  "active": true,
+  "name": "Coin Dance",
+  "header": "Informational",
+  "tags": [
+    "Network",
+    "Tool",
+    "Informational"
+  ],
+  "logo": {
+    "alt": "Coin dance logo",
+    "width": 307,
+    "height": 307,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/coindance.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Bitcoin Cash network statistics and resources service.",
+  "primary": {
+    "href": "https://cash.coin.dance",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

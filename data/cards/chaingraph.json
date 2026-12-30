@@ -1,0 +1,30 @@
+{
+  "id": "chaingraph",
+  "active": true,
+  "name": "Chaingraph",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Chain graph logo",
+    "width": 130,
+    "height": 130,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/chaingraph.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Chaingraph is a multi-node blockchain indexer and GraphQL API.",
+  "credit": "bitjson",
+  "primary": {
+    "href": "https://chaingraph.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

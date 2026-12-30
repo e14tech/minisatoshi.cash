@@ -1,0 +1,31 @@
+{
+  "id": "fullstack-cash",
+  "active": true,
+  "name": "FullStack.Cash",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool",
+    "DevTeam"
+  ],
+  "logo": {
+    "alt": "Full Stack logo",
+    "width": 305,
+    "height": 264,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/FullStack.png?v=0.01"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "BCH Blockahin As-A-Service. FullStack provides back end infrastructure, so front-end developers can hit the ground running.",
+  "credit": "PSF",
+  "primary": {
+    "href": "https://fullstack.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

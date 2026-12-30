@@ -1,0 +1,29 @@
+{
+  "id": "verify-message",
+  "active": true,
+  "name": "Verify Message",
+  "header": "Tool",
+  "tags": [
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Bitcoin.com logo",
+    "width": 600,
+    "height": 600,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bcom-logo.svg?v=2"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Verify a message signed by a Bitcoin Cash private key.",
+  "credit": "Bitcoin.com",
+  "primary": {
+    "href": "https://bitcoin.com/tools/verify-message",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

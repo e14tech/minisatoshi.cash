@@ -1,0 +1,31 @@
+{
+  "id": "slp-token-explorer",
+  "active": true,
+  "name": "SLP Token Explorer",
+  "header": "Explorer",
+  "tags": [
+    "Network",
+    "Explorer",
+    "SLP"
+  ],
+  "logo": {
+    "alt": "SLP logo",
+    "width": 160,
+    "height": 162,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/slp.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Explore Bitcoin Cash tokens with analytics and transactions.",
+  "credit": "SalemKode",
+  "primary": {
+    "href": "https://simpleledger.info",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

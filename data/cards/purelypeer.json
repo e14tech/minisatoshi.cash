@@ -1,0 +1,48 @@
+{
+  "id": "purelypeer",
+  "active": true,
+  "name": "PurelyPeer",
+  "header": "Merchant Map",
+  "tags": [
+    "dApp",
+    "Wallet",
+    "Entertainment",
+    "Game",
+    "CashToken",
+    "Map"
+  ],
+  "logo": {
+    "alt": "Purely peer logo",
+    "width": 360,
+    "height": 360,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/PurelyPeer.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A BCH-take on geocaching and a digital, non-custodial wallet to gamify purely peer-to-peer cash adoption! Quest-hunters can find hidden cashdrops and collect Bitcoin Cash. The map UI also acts as a merchant map.",
+  "credit": "architect, Joemar",
+  "primary": {
+    "href": "https://purelypeer.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/PurelyPeerApp",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/PurelyPeer",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

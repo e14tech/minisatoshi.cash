@@ -1,0 +1,30 @@
+{
+  "id": "bitcoin-cash-city",
+  "active": true,
+  "name": "Bitcoin Cash City",
+  "header": "Conference",
+  "tags": [
+    "Community",
+    "Conference",
+    "Social"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash City logo",
+    "width": 230,
+    "height": 358,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/BitcoinCashCity.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A group of Bitcoin Cash supporters based in Townsville, Australia spreading adoption to merchants and individuals. They also host conferences!",
+  "primary": {
+    "href": "https://bchcity.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tipb-ch",
+  "active": true,
+  "name": "tipb.ch",
+  "header": "Tool",
+  "tags": [
+    "Tool"
+  ],
+  "logo": {
+    "alt": "tip bch logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A simple site enabling anyone to create a page with their BCH address for tips/donations.",
+  "primary": {
+    "href": "https://tipb.ch/create",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

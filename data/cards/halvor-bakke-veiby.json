@@ -1,0 +1,37 @@
+{
+  "id": "halvor-bakke-veiby",
+  "active": true,
+  "name": "Halvor Bakke-Veiby",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Halvor logo",
+    "width": 692,
+    "height": 714,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/halvor.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Halvor is a rocket engineer, co-founder of space debris cleanup company Solstorm (named one of the world's most exciting private space companies alongside SpaceX, Blue Origin, in 2023). Halvor co-developed Norway's first mobile bitcoin wallet in 2017. He is part of the Riften Labs team.",
+  "credit": "Halvor",
+  "primary": {
+    "href": "https://valbergconsulting.no",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/halvor-bakke-veiby-2b4307127",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    }
+  ]
+}

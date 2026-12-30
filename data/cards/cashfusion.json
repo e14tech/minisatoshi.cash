@@ -1,0 +1,38 @@
+{
+  "id": "cashfusion",
+  "active": true,
+  "name": "CashFusion",
+  "header": "Privacy",
+  "tags": [
+    "Privacy",
+    "Wallet",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Cash fusion logo",
+    "width": 174,
+    "height": 174,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/CashFusion.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A fully decentralized privacy protocol obscuring spending making it difficult for chain-analysis companies to track your coins.",
+  "primary": {
+    "href": "https://cashfusion.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/cashfusion",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    }
+  ]
+}

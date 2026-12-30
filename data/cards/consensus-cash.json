@@ -1,0 +1,37 @@
+{
+  "id": "consensus-cash",
+  "active": true,
+  "name": "Consensus.cash",
+  "header": "Informational",
+  "tags": [
+    "Informational",
+    "Technical"
+  ],
+  "logo": {
+    "alt": "Consensus.cash logo",
+    "width": 160,
+    "height": 160,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/consensus.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A community site that visualizes sentiment on Bitcoin Cash upgrade proposals (CHIPs), projects, and priorities. It is experimental and not a vote.",
+  "primary": {
+    "href": "https://consensus.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/ConsensusCash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

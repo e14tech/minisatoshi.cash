@@ -1,0 +1,29 @@
+{
+  "id": "event-cash",
+  "active": true,
+  "name": "Event.cash",
+  "header": "Tool",
+  "tags": [
+    "Tool",
+    "Entertainment"
+  ],
+  "logo": {
+    "alt": "Event.cash logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Create a meetup, teach a class, start a workout group, or host any type of event. Sell tickets for events with instant payments in Bitcoin Cash.",
+  "primary": {
+    "href": "https://event.cash/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

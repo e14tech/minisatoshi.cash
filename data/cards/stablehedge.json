@@ -1,0 +1,39 @@
+{
+  "id": "stablehedge",
+  "active": true,
+  "name": "StableHedge",
+  "header": "DeFi",
+  "tags": [
+    "Technical",
+    "Tool",
+    "DeFi"
+  ],
+  "logo": {
+    "alt": "StableHedge logo",
+    "width": 170,
+    "height": 177,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/stablehedge.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "StableHedge is a novel DeFi protocol built on the Bitcoin Cash (BCH) blockchain, designed to mitigate price volatility risks while enabling instant liquidity. By tokenizing AnyHedge contracts and integrating strategic hedging, StableHedge offers a stable, redeemable token pegged to USD value, eliminating lock-in periods and reducing counterparty fees.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://paytaca.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/paytaca/stablehedge-paper",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

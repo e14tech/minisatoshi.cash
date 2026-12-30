@@ -1,0 +1,30 @@
+{
+  "id": "d3lphi-oracle",
+  "active": true,
+  "name": "d3lphi-oracle",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "d3lphi oracle logo",
+    "width": 326,
+    "height": 326,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/d3lphi-oracle.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "On-chain oracles on the Bitcoin Cash network. Built by Riften Labs.",
+  "credit": "Riften Labs",
+  "primary": {
+    "href": "https://gitlab.com/riftenlabs/moria/oracle-contract",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

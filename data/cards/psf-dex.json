@@ -1,0 +1,30 @@
+{
+  "id": "psf-dex",
+  "active": true,
+  "name": "PSF DEX",
+  "header": "DEX",
+  "tags": [
+    "DEX",
+    "SLP"
+  ],
+  "logo": {
+    "alt": "Permissionless Software Foundation logo",
+    "width": 512,
+    "height": 512,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/psf.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "The BCH DEX is a decentralized network for trading SLP tokens on the Bitcoin Cash blockchain.",
+  "credit": "PSF",
+  "primary": {
+    "href": "https://dex.fullstack.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

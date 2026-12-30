@@ -1,0 +1,60 @@
+{
+  "id": "mobazha",
+  "active": true,
+  "name": "Mobazha",
+  "header": "Commerce",
+  "tags": [
+    "Commerce"
+  ],
+  "logo": {
+    "alt": "Mobazha logo",
+    "width": 640,
+    "height": 640,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/mobazha.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A hosted decentralized commerce platform for independent sellers, rebuilt by the OpenBazaar community. Merchants accept Bitcoin Cash with direct payments and moderated 2-of-3 multisig escrow.",
+  "primary": {
+    "href": "https://mobazha.org/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://app.mobazha.org/",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to other site",
+      "icon": "bi bi-link-45deg"
+    },
+    {
+      "href": "https://t.me/MobazhaHQ",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://discord.gg/3KCPBYxXgb",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Discord",
+      "icon": "bi bi-discord"
+    },
+    {
+      "href": "https://github.com/mobazha",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://x.com/MobazhaHQ",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

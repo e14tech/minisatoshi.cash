@@ -1,0 +1,37 @@
+{
+  "id": "campfire",
+  "active": true,
+  "name": "Campfire",
+  "header": "P2P Exchange",
+  "tags": [
+    "Exchange",
+    "DeFi"
+  ],
+  "logo": {
+    "alt": "Campfire logo",
+    "width": 192,
+    "height": 192,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/campfire.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Non-custodial peer-to-peer exchange for trading BCH and CashTokens for fiat using smart-contract escrow.",
+  "primary": {
+    "href": "https://campfire.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/BeltranLeo/Campfire",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

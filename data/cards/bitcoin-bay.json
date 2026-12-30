@@ -1,0 +1,29 @@
+{
+  "id": "bitcoin-bay",
+  "active": true,
+  "name": "Bitcoin Bay",
+  "header": "Development Team",
+  "tags": [
+    "DevTeam"
+  ],
+  "logo": {
+    "alt": "Bitcoin Bay logo",
+    "width": 125,
+    "height": 147,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoinbay.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Blockchain and crypto solutions company that has been active in the space since 2013. Comprised of Blockchain experts that specialize in consulting, product development, smart contract application development, education and community engagement. Also hosts crypto meetups and hackathons.",
+  "credit": "Bitcoin Bay",
+  "primary": {
+    "href": "https://bitcoinbay.ca",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

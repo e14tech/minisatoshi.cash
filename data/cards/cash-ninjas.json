@@ -1,0 +1,38 @@
+{
+  "id": "cash-ninjas",
+  "active": true,
+  "name": "Cash Ninjas",
+  "header": "NFT",
+  "tags": [
+    "CashToken",
+    "Cash Token",
+    "NFT"
+  ],
+  "logo": {
+    "alt": "Cash ninjas logo",
+    "width": 130,
+    "height": 155,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cash-ninjas.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "NFT collection of ninjas each with a unique clan and backstory!",
+  "primary": {
+    "href": "https://ninjas.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/cashninjas",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    }
+  ]
+}

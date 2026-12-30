@@ -1,0 +1,29 @@
+{
+  "id": "buy-hodl-sell",
+  "active": true,
+  "name": "Buy Hodl Sell",
+  "header": "Network",
+  "tags": [
+    "Network",
+    "Explorer"
+  ],
+  "logo": {
+    "alt": "Buy hodl sell logo",
+    "width": 1900,
+    "height": 100,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bhs.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Bitcoin and Bitcoin Cash transaction visualizer with support for CashTokens, CashFusion, and more.",
+  "primary": {
+    "href": "https://buyhodlsell.com/tx-watch",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

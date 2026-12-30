@@ -1,0 +1,42 @@
+{
+  "id": "stake",
+  "active": true,
+  "name": "Stake",
+  "header": "Gambling",
+  "tags": [
+    "Gambling"
+  ],
+  "logo": {
+    "alt": "Stake logo",
+    "width": 447,
+    "height": 222,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/stake.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "One of the largest online gambling platforms offering traditional casino games (such as slots, blackjack, roulette) and sports betting. Deposits and withdrawals primarily with crypto.",
+  "primary": {
+    "href": "https://stake.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/stake",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://facebook.com/StakeCasino",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Facebook",
+      "icon": "bi bi-facebook"
+    }
+  ]
+}

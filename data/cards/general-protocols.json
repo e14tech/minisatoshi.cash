@@ -1,0 +1,55 @@
+{
+  "id": "general-protocols",
+  "active": true,
+  "name": "General Protocols",
+  "header": "Development Team",
+  "tags": [
+    "DevTeam"
+  ],
+  "logo": {
+    "alt": "General protocols logo",
+    "width": 100,
+    "height": 100,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/GeneralProtocols.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Prides itself on developing permissionless, trustless, borderless financial solutions for the whole world.",
+  "credit": "General Protocols",
+  "primary": {
+    "href": "https://generalprotocols.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/GeneralProtocols",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://youtube.com/@generalprotocols",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://x.com/GeneralProtocol",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://www.reddit.com/user/GeneralProtocols",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Reddit",
+      "icon": "bi bi-reddit"
+    }
+  ]
+}

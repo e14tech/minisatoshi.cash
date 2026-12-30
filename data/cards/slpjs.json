@@ -1,0 +1,30 @@
+{
+  "id": "slpjs",
+  "active": true,
+  "name": "SLPJS",
+  "header": "Development",
+  "tags": [
+    "DevTool",
+    "SLP"
+  ],
+  "logo": {
+    "alt": "SLPJS logo",
+    "width": 160,
+    "height": 162,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/slp.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A JavaScript library for validating and building SLP token transactions.",
+  "credit": "SLP",
+  "primary": {
+    "href": "https://github.com/simpleledger/slpjs",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

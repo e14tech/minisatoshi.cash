@@ -1,0 +1,28 @@
+{
+  "id": "bchutil",
+  "active": true,
+  "name": "bchutil",
+  "header": "Development",
+  "tags": [
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "bchutil logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Package bchutil provides bitcoin cash-specific convenience functions and types. A comprehensive suite of tests is provided to ensure proper functionality. This package was developed for bchd, an alternative full-node implementation of bitcoin cash. Although it was primarily written for bchd, this package has intentionally been designed so it can be used as a standalone package for any projects needing the functionality provided.",
+  "primary": {
+    "href": "https://github.com/gcash/bchutil",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

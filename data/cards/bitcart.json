@@ -1,0 +1,27 @@
+{
+  "id": "bitcart",
+  "active": true,
+  "name": "Bitcart",
+  "header": "Point of Sale",
+  "tags": [
+    "POS"
+  ],
+  "logo": {
+    "alt": "bitcart logo",
+    "width": 598,
+    "height": 531,
+    "className": "card-img-small me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcart.svg"
+  },
+  "titleClass": "text-break mb-0",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between align-items-center p-md-1",
+  "headerFlex": false,
+  "primary": {
+    "href": "https://bitcart.ai",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

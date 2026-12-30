@@ -1,0 +1,37 @@
+{
+  "id": "bch-toronto",
+  "active": true,
+  "name": "BCH Toronto",
+  "header": "Meetup",
+  "tags": [
+    "Meetup"
+  ],
+  "logo": {
+    "alt": "bch toronto meetup",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemCircle",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Come and see why BCH is the true vision of Satoshi Nakamoto at our monthly meetups in Toronto, Canada! With the growing interest in BCH and it's potential to become the world's top choice for electronic cash, the BCH Toronto Meetup hosts ongoing events which encompass everything within the current state of the BCH community. Bitcoin Cash merchandise, giveaways and raffles, speakers from the BCH community, as well as opportunities to receive free Bitcoin Cash are only a few reasons to join and attend.",
+  "credit": "Jerry Quian",
+  "primary": {
+    "href": "https://meetup.com/tokyo-bitcoin-cash-meetup-group/?eventOrigin=event_home_page",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "http://bitcoincash.tokyo",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to other site",
+      "icon": "bi bi-link-45deg"
+    }
+  ]
+}

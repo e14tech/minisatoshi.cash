@@ -1,0 +1,29 @@
+{
+  "id": "bch-global-meetups",
+  "active": true,
+  "name": "BCH Global Meetups",
+  "header": "Meetup",
+  "tags": [
+    "Meetup"
+  ],
+  "logo": {
+    "alt": "virtual bch meetup",
+    "width": 1025,
+    "height": 576,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/virtualbchmeetup.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Connect with the Bitcoin Cash community online! Meetups are hosted virtually in different time zones to accommodate everyone. Join us and help build better money for the world.",
+  "credit": "Vikram",
+  "primary": {
+    "href": "https://www.meetup.com/bch_global_meetups/?eventOrigin=event_home_page",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

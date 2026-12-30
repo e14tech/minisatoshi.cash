@@ -1,0 +1,30 @@
+{
+  "id": "cashtags",
+  "active": true,
+  "name": "CashTags",
+  "header": "Paper Wallet",
+  "tags": [
+    "Wallet",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Cash tags logo",
+    "width": 695,
+    "height": 695,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashtags.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Service for printable QR Codes (Payment URLs) whose value amounts can be specified in fiat (e.g. USD).",
+  "credit": "Jim Hamill",
+  "primary": {
+    "href": "https://tags.infra.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "john-moriarty",
+  "active": true,
+  "name": "John Moriarty",
+  "header": "Influencer",
+  "tags": [
+    "Social",
+    "Influencer"
+  ],
+  "logo": {
+    "alt": "John Moriarty picture",
+    "width": 300,
+    "height": 300,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/johnmoriarty.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "John Moriarty is a Bitcoin geek since 2015, and an all around geek since 1992. John strives to present technical knowledge in an understandable way via his channel Bitcoin Out Loud, and has worked on various Bitcoin Cash media projects.",
+  "credit": "John Moriarty",
+  "primary": {
+    "href": "https://x.com/JLMoriart",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/JLMoriart",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://www.youtube.com/channel/UCEK-SM-KV_DJdijO3RboxBQ",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://soundcloud.com/john-lank1",
+      "className": "fs-5r text-secondary me-2",
+      "icon": "bi bi-music"
+    }
+  ]
+}

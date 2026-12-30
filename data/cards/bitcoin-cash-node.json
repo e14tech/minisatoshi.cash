@@ -1,0 +1,48 @@
+{
+  "id": "bitcoin-cash-node",
+  "active": true,
+  "name": "Bitcoin Cash Node",
+  "header": "Node",
+  "tags": [
+    "Node"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash Node logo",
+    "width": 209,
+    "height": 176,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bchn-logomark.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "The most popular Bitcoin Cash node software.",
+  "primary": {
+    "href": "https://bitcoincashnode.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/bitcoincashnode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/bitcoincashnode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://reddit.com/r/BitcoinCash_Node/",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Reddit",
+      "icon": "bi bi-reddit"
+    }
+  ]
+}

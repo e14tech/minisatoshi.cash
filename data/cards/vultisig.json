@@ -1,0 +1,60 @@
+{
+  "id": "vultisig",
+  "active": true,
+  "name": "Vultisig",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "Vultisig logo",
+    "width": 120,
+    "height": 120,
+    "className": "card-img-standard ecosystemCircle me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/vultisig.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "No seed phrase to lose. Vultisig protects your crypto across your own devices, so only you can move your money. Works with 30+ coins including Bitcoin Cash, on iPhone, Android, desktop, and browser. Free and open-source.",
+  "primary": {
+    "href": "https://vultisig.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/vultisig",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://x.com/vultisig",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://t.me/vultisig",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://discord.gg/thq64eaYVN",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Discord",
+      "icon": "bi bi-discord"
+    },
+    {
+      "href": "https://youtube.com/@Vultisig",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to YouTube",
+      "icon": "bi bi-youtube"
+    }
+  ]
+}

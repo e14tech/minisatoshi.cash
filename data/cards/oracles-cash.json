@@ -1,0 +1,32 @@
+{
+  "id": "oracles-cash",
+  "active": true,
+  "name": "Oracles.Cash",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Oracles.cash logo",
+    "width": 512,
+    "height": 512,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "id": "oraclesCash",
+    "srcLight": "images/Ecosystem/oracles-light.svg",
+    "srcDark": "images/Ecosystem/oracles-dark.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Beautiful, accountable, verifiable price oracles. Built by General Protocols.",
+  "credit": "General Protocols",
+  "primary": {
+    "href": "https://oracles.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

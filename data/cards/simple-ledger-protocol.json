@@ -1,0 +1,51 @@
+{
+  "id": "simple-ledger-protocol",
+  "active": true,
+  "name": "Simple Ledger Protocol",
+  "header": "Informational",
+  "tags": [
+    "DevTool",
+    "Tool",
+    "SLP",
+    "Informational"
+  ],
+  "logo": {
+    "alt": "SLP logo",
+    "width": 160,
+    "height": 162,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/slp.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A simple, on-chain, SPV-friendly token architecture.",
+  "credit": "SLP",
+  "primary": {
+    "href": "https://simpleledger.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/simpleledger",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/simpleledger",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://slp.dev/tooling/ecslp",
+      "className": "fs-5r text-secondary me-2",
+      "icon": "bi bi-file-text"
+    }
+  ]
+}

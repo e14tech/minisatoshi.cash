@@ -1,0 +1,36 @@
+{
+  "id": "bchtools-cash",
+  "active": true,
+  "name": "BCHTools.cash",
+  "header": "Tool",
+  "tags": [
+    "Tool"
+  ],
+  "logo": {
+    "alt": "BCH Tools logo",
+    "width": 32,
+    "height": 32,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bchtools.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A collection of independent, free-to-use Bitcoin Cash tools, experiments, and infrastructure, grouped by development stage.",
+  "primary": {
+    "href": "https://bchtools.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/alberdioni8406/bchhub",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

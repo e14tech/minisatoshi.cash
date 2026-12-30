@@ -1,0 +1,32 @@
+{
+  "id": "bitcoin-protocol-bch-graphics",
+  "active": true,
+  "name": "Bitcoin Protocol BCH Graphics",
+  "header": "Graphics, Branding",
+  "tags": [
+    "Commerce",
+    "Art",
+    "Icons",
+    "Brand",
+    "Graphic"
+  ],
+  "logo": {
+    "alt": "Bitcoin protocol logo",
+    "width": 627,
+    "height": 484,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoinprotocol.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Collection of BCH graphics by Bitcoin Protocol.",
+  "primary": {
+    "href": "https://bitcoinprotocol.org/bitcoin-cash-logos",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

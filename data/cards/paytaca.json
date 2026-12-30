@@ -1,0 +1,73 @@
+{
+  "id": "paytaca",
+  "active": true,
+  "name": "Paytaca",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "Paytaca logo",
+    "width": 292,
+    "height": 337,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/paytaca.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A popular Bitcoin Cash mobile and browser wallet with point-of-sale support and integration to many BCH tools. Supports CashTokens.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://paytaca.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://apps.apple.com/app/paytaca/id1451795432",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple App Store",
+      "icon": "bi bi-apple"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.paytaca.app",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-google-play"
+    },
+    {
+      "href": "https://chrome.google.com/webstore/detail/paytaca/pakphhpnneopheifihmjcjnbdbhaaiaa",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to plugin",
+      "icon": "bi bi-browser-chrome"
+    },
+    {
+      "href": "https://t.me/PaytacaWalletApp",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/_paytaca_",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/paytaca/",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    },
+    {
+      "href": "https://github.com/paytaca/paytaca-app",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

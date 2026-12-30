@@ -1,0 +1,45 @@
+{
+  "id": "quantumroot",
+  "active": true,
+  "name": "Quantumroot",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool",
+    "CashToken"
+  ],
+  "logo": {
+    "alt": "Quantumroot logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A post-quantum vault for Bitcoin Cash. It uses CashTokens and LM-OTS (RFC 8554) so funds can stay quantum-safe at rest while still using efficient Schnorr spends today. Contracts, tests, and Chipnet example transactions are published.",
+  "credit": "bitjson",
+  "primary": {
+    "href": "https://blog.bitjson.com/quantumroot/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/bitjson/quantumroot",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://x.com/bitjson",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

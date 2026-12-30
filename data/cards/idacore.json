@@ -1,0 +1,29 @@
+{
+  "id": "idacore",
+  "active": true,
+  "name": "IDACORE",
+  "header": "Hosting",
+  "tags": [
+    "Commerce",
+    "Hosting"
+  ],
+  "logo": {
+    "alt": "IDACORE logo",
+    "width": 32,
+    "height": 32,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/idacore.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Colocation and IP transit from a Boise, Idaho datacenter. Bring a single server or fill a whole cabinet. BCH is the only crypto accepted, and payments are non-custodial.",
+  "primary": {
+    "href": "https://idacore.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

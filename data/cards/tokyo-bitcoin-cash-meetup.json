@@ -1,0 +1,37 @@
+{
+  "id": "tokyo-bitcoin-cash-meetup",
+  "active": true,
+  "name": "Tokyo Bitcoin Cash Meetup",
+  "header": "Meetup",
+  "tags": [
+    "Meetup"
+  ],
+  "logo": {
+    "alt": "Tokyo meetup logo",
+    "width": 336,
+    "height": 336,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemCircle",
+    "loading": "lazy",
+    "src": "images/Ecosystem/tokyomeetup.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Having risen from the ashes of the Bitcoin BTC Tokyo Meetup which disintegrated in 2017, the first ever Bitcoin Cash Meetup was held in Tokyo in 2017. It meets every week at a range of BCH accepting bars and restaurants to share knowledge with people about Bitcoin as a P2P Electronic Cash System, how to get it and use it, the history of Bitcoin, the incredible technology, the economics, and the ongoing excitement for the future of decentralised permissionless cash. Why not join to find out more? No prior knowledge required.",
+  "credit": "BigV + Makoto Takizawa",
+  "primary": {
+    "href": "https://meetup.com/tokyo-bitcoin-cash-meetup-group/?eventOrigin=event_home_page",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "http://bitcoincash.tokyo",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to other site",
+      "icon": "bi bi-link-45deg"
+    }
+  ]
+}

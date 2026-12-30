@@ -1,0 +1,65 @@
+{
+  "id": "electron-cash",
+  "active": true,
+  "name": "Electron Cash",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "Electron cash logo",
+    "width": 256,
+    "height": 256,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/EC.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A powerful SPV wallet for desktop and mobile. Has CashFusion & RPA support built-in and support for Flipstarter, WalletConnect, and more via plugins. Supports CashTokens.",
+  "primary": {
+    "href": "https://electroncash.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/Electron-Cash/Electron-Cash/releases",
+      "className": "fs-5r text-secondary me-2",
+      "icon": "bi bi-pc-display"
+    },
+    {
+      "href": "https://apps.apple.com/us/app/electron-cash/id1359700089",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple App Store",
+      "icon": "bi bi-apple"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=org.electroncash.wallet&hl=en_US",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-android2"
+    },
+    {
+      "href": "https://t.me/electroncashwallet",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://github.com/Electron-Cash/Electron-Cash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://wiki.electroncash.de/wiki/Main_Page#Partners",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Wiki",
+      "icon": "bi bi-wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "cash-address-converter",
+  "active": true,
+  "name": "Cash Address Converter",
+  "header": "Tool",
+  "tags": [
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Bitcoin.com logo",
+    "width": 600,
+    "height": 600,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bcom-logo.svg?v=2"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Convert a Bitcoin Cash address into either the new CashAddr format or Legacy format.",
+  "credit": "Bitcoin.com",
+  "primary": {
+    "href": "https://bitcoin.com/tools/cash-address-converter",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

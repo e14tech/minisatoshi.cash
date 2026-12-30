@@ -1,0 +1,43 @@
+{
+  "id": "cm-works",
+  "active": true,
+  "name": "CM_Works",
+  "header": "Artist",
+  "tags": [
+    "Art"
+  ],
+  "logo": {
+    "alt": "cm works picture",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cmworks.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "CM is a graphic artist and illustrator posessing multiple art styles to meet client's needs. CM began accepting BCH for his work in 2023 and has designed content for a number of BCH projects.",
+  "credit": "CM_Works",
+  "primary": {
+    "href": "https://thecmworks.my.canva.site",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/CM_Workzs",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/cmwo_rks",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "jeremy",
+  "active": true,
+  "name": "Jeremy",
+  "header": "Influencer",
+  "tags": [
+    "Developer",
+    "Social",
+    "Influencer"
+  ],
+  "logo": {
+    "alt": "Jeremy picture",
+    "width": 625,
+    "height": 625,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/jeremybchpod.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Jeremy is a 2013 Bitcoiner following BCH on its rise to global reserve currency. In 2021 he started the Bitcoin Cash Podcast to educate people on Bitcoin Cash & also works on Selene Wallet + BLISS.",
+  "credit": "Jeremy",
+  "primary": {
+    "href": "https://bitcoincashpodcast.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/Jeremy_BCH",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

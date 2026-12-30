@@ -1,0 +1,30 @@
+{
+  "id": "jedex",
+  "active": true,
+  "name": "jedex",
+  "header": "DEX",
+  "tags": [
+    "DEX",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "bitjson logo",
+    "width": 600,
+    "height": 600,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/jedex.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Joint-Execution Decentralized Exchange is a technical demonstration of a decentralized exchange built on Bitcoin Cash using CashTokens.",
+  "credit": "bitjson",
+  "primary": {
+    "href": "https://github.com/bitjson/jedex",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

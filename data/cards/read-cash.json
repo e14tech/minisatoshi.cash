@@ -1,0 +1,29 @@
+{
+  "id": "read-cash",
+  "active": true,
+  "name": "Read.Cash",
+  "header": "Social",
+  "tags": [
+    "Social"
+  ],
+  "logo": {
+    "alt": "Read.cash logo",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/read.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A conventionally hosted long-format blogging platform, with BCH tipping for content.",
+  "credit": "Simon",
+  "primary": {
+    "href": "https://read.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

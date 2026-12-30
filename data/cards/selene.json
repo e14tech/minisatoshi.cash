@@ -1,0 +1,61 @@
+{
+  "id": "selene",
+  "active": true,
+  "name": "Selene",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "Selene logo",
+    "width": 420,
+    "height": 420,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/selene.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A sleek, robust, user-friendly SPV wallet that makes joining the BCH economy as easy and compelling as possible. iOS, Android, and web wallets available.",
+  "credit": "Kallisti + Jeremy",
+  "primary": {
+    "href": "https://selene.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://apps.apple.com/sn/app/selene-wallet-bitcoin-cash/id6449441422",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple App Store",
+      "icon": "bi bi-apple"
+    },
+    {
+      "href": "https://play.google.com/store/search?q=selene%20wallet&c=apps&hl=en_US",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-google-play"
+    },
+    {
+      "href": "https://app.selene.cash/wallet",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-browser-safari"
+    },
+    {
+      "href": "https://t.me/SeleneWallet",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://gitlab.com/selene.cash/selene-wallet",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

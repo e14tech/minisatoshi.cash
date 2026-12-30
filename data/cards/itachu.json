@@ -1,0 +1,37 @@
+{
+  "id": "itachu",
+  "active": true,
+  "name": "Itachu",
+  "header": "Artist",
+  "tags": [
+    "Art"
+  ],
+  "logo": {
+    "alt": "itachu picture",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/itachu.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Itachu is a Native American activist that uses his talent to bring awareness and support to people and places that need it the most. He created the art for Reapers Project on SmartBCH and designed the art for the Cash Ninjas project!",
+  "credit": "Itachu",
+  "primary": {
+    "href": "https://x.com/Itachu__",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/Itachu__",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

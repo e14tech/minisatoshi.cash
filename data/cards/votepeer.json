@@ -1,0 +1,50 @@
+{
+  "id": "votepeer",
+  "active": true,
+  "name": "VotePeer",
+  "header": "Tool, dApp",
+  "tags": [
+    "Tool",
+    "dApp"
+  ],
+  "logo": {
+    "alt": "Vote Peer logo",
+    "width": 295,
+    "height": 295,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/votepeer.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "VotePeer allows you to rapidly set up hold a vote or a poll on top of the Bitcoin Cash blockchain that implements the two option vote Bitcoin Cash smart contract.",
+  "credit": "dagurval",
+  "primary": {
+    "href": "https://voter.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/votepeer",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://t.me/buip129",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://gitlab.com/bitcoinunlimited/votepeerjs",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

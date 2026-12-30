@@ -1,0 +1,28 @@
+{
+  "id": "bitcoin-unlimited",
+  "active": true,
+  "name": "Bitcoin Unlimited",
+  "header": "Node",
+  "tags": [
+    "Node"
+  ],
+  "logo": {
+    "alt": "Bitcoin Unlimited logo",
+    "width": 512,
+    "height": 512,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoinunlimited.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A powerful Bitcoin Cash node with technology including XThin and Graphene.",
+  "primary": {
+    "href": "https://bitcoinunlimited.info",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

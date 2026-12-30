@@ -1,0 +1,28 @@
+{
+  "id": "stack-wallet",
+  "active": true,
+  "name": "Stack Wallet",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "Stack wallet logo",
+    "width": 142,
+    "height": 110,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/stack.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A multicoin wallet with UTXO (coin) control. Includes CashFusion support.",
+  "primary": {
+    "href": "https://stackwallet.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bigblockiftrue",
+  "active": true,
+  "name": "BigBlockIfTrue",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "BigBlockIfTrue logo",
+    "width": 301,
+    "height": 301,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bigblockiftrue.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "BigBlockIfTrue has been following BCH since 2017. He created one of the first graphics packs for BCH and translated Electron Cash into Dutch, and now contributes to the development of the BCHN source code. BigBlockIfTrue holds a PhD degree in an engineering discipline and has professional programming experience in various languages, including C++, Python, and Java.",
+  "credit": "BigBlockIfTrue",
+  "primary": {
+    "href": "https://bitcoincashnode.org/members/bigblockiftrue",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/BigBlockIfTrue",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://gitlab.com/BigBlockIfTrue",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

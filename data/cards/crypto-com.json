@@ -1,0 +1,28 @@
+{
+  "id": "crypto-com",
+  "active": true,
+  "name": "Crypto.com",
+  "header": "Exchange (CEX)",
+  "tags": [
+    "Exchange",
+    "CEX"
+  ],
+  "logo": {
+    "alt": "Crypto.com logo",
+    "width": 2500,
+    "height": 2500,
+    "className": "card-img-small me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cryptocom.svg"
+  },
+  "titleClass": "text-break mb-0",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between align-items-center p-md-1",
+  "headerFlex": false,
+  "primary": {
+    "href": "https://crypto.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

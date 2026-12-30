@@ -1,0 +1,37 @@
+{
+  "id": "permissionless-software-foundation",
+  "active": true,
+  "name": "Permissionless Software Foundation",
+  "header": "Development Team",
+  "tags": [
+    "DevTeam"
+  ],
+  "logo": {
+    "alt": "Permissionless Software Foundation logo",
+    "width": 512,
+    "height": 512,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/psf.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Open-source software aimed at protecting individual freedom in economic activity.",
+  "credit": "PSF",
+  "primary": {
+    "href": "https://psfoundation.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/Permissionless-Software-Foundation",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

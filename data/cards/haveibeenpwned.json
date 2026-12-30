@@ -1,0 +1,28 @@
+{
+  "id": "haveibeenpwned",
+  "active": true,
+  "name": "haveibeenpwned",
+  "header": "Tool",
+  "tags": [
+    "Tool"
+  ],
+  "logo": {
+    "alt": "have i been powned logo",
+    "width": 288,
+    "height": 296,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/pwned.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Allows you to search across multiple data breaches to see if your email address or phone number has been compromised. Accepts donations in BCH.",
+  "primary": {
+    "href": "https://haveibeenpwned.com/Donate",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

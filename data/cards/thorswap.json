@@ -1,0 +1,29 @@
+{
+  "id": "thorswap",
+  "active": true,
+  "name": "ThorSwap",
+  "header": "DEX",
+  "tags": [
+    "DeFi",
+    "DEX"
+  ],
+  "logo": {
+    "alt": "Thor swap logo",
+    "width": 2988,
+    "height": 2988,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/thorswap.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "DEX with support for nine native assets including BCH. Directly connect with any non-custodial wallet.",
+  "primary": {
+    "href": "https://thorswap.finance",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

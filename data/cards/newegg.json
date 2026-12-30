@@ -1,0 +1,28 @@
+{
+  "id": "newegg",
+  "active": true,
+  "name": "Newegg",
+  "header": "Commerce",
+  "tags": [
+    "Commerce"
+  ],
+  "logo": {
+    "alt": "New egg logo",
+    "width": 415,
+    "height": 205,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/newegg.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Online retailer specializing in computer hardware and consumer electronics.",
+  "primary": {
+    "href": "https://kb.newegg.com/knowledge-base/using-crypto-on-newegg/#using-bitpay-on-newegg",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

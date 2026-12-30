@@ -1,0 +1,32 @@
+{
+  "id": "paytaca-ai",
+  "active": true,
+  "name": "Paytaca AI",
+  "header": "Tool",
+  "tags": [
+    "dApp",
+    "Tool",
+    "AI",
+    "Artificial Intelligence"
+  ],
+  "logo": {
+    "alt": "Paytaca AI logo",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/paytaca-ai.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "AI access paid with Bitcoin Cash or LIFT. Buy prepaid time credits for coding and research models, or pay as you go for image, video, and audio generation, with no account or subscription.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://paytaca.ai",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

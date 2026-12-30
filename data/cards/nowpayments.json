@@ -1,0 +1,27 @@
+{
+  "id": "nowpayments",
+  "active": true,
+  "name": "NowPayments",
+  "header": "Point of Sale",
+  "tags": [
+    "POS"
+  ],
+  "logo": {
+    "alt": "now payments logo",
+    "width": 56,
+    "height": 16,
+    "className": "card-img-small me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/nowpayments.svg"
+  },
+  "titleClass": "text-break mb-0",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between align-items-center p-md-1",
+  "headerFlex": false,
+  "primary": {
+    "href": "https://nowpayments.io",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

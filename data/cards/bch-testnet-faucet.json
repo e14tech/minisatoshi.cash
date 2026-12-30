@@ -1,0 +1,29 @@
+{
+  "id": "bch-testnet-faucet",
+  "active": true,
+  "name": "BCH Testnet Faucet",
+  "header": "Faucet",
+  "tags": [
+    "DevTool",
+    "Faucet"
+  ],
+  "logo": {
+    "alt": "BCH test net faucet logo",
+    "width": 247,
+    "height": 247,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/testnetfaucet.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A testnet faucet for Bitcoin Cash! It is built with Python and is funded by the Bitcoin Cash community. Start developing at no cost using testnet coins.",
+  "primary": {
+    "href": "https://tbch.googol.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

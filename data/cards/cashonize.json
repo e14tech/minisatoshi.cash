@@ -1,0 +1,54 @@
+{
+  "id": "cashonize",
+  "active": true,
+  "name": "Cashonize",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "Cashonize wallet logo",
+    "width": 490,
+    "height": 491,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashonize.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A cross-platform, open-source Bitcoin Cash wallet with support for CashTokens, WalletConnect, and CashConnect.",
+  "credit": "MrZwets",
+  "primary": {
+    "href": "https://cashonize.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/cashonize",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://github.com/cashonize/cashonize-wallet",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://github.com/cashonize/cashonize-wallet/releases",
+      "className": "fs-5r text-secondary me-2",
+      "icon": "bi bi-pc-display"
+    },
+    {
+      "href": "https://github.com/cashonize/cashonize-wallet/releases",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-android2"
+    }
+  ]
+}

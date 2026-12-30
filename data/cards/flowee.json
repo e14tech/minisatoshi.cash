@@ -1,0 +1,29 @@
+{
+  "id": "flowee",
+  "active": true,
+  "name": "Flowee",
+  "header": "Development Team",
+  "tags": [
+    "DevTeam"
+  ],
+  "logo": {
+    "alt": "Flowee logo",
+    "width": 23,
+    "height": 24,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/flowee.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Flowee provides applications, web-services and programming interfaces that give you access to a large range of Bitcoin Cash features.",
+  "credit": "flowee",
+  "primary": {
+    "href": "https://flowee.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

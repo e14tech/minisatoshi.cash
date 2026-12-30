@@ -1,0 +1,43 @@
+{
+  "id": "jim-hamill",
+  "active": true,
+  "name": "Jim Hamill",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Jim Hamill logo",
+    "width": 300,
+    "height": 300,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/jimhamill.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Jim is a full-stack developer with over ten years experience in Software and Web Development who has built several products for Bitcoin Cash. He is the creator of CashTags and maintains Developers.Cash, a catalogue of Development Resources for Bitcoin Cash. He is a Software Developer at General Protocols and assists with Selene Wallet.",
+  "credit": "Jim Hamill",
+  "primary": {
+    "href": "https://github.com/jimtendo",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/jimtendo",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://git.xulu.tech/jimtendo",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

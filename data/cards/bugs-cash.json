@@ -1,0 +1,29 @@
+{
+  "id": "bugs-cash",
+  "active": true,
+  "name": "bugs.cash",
+  "header": "Game",
+  "tags": [
+    "Game",
+    "Faucet"
+  ],
+  "logo": {
+    "alt": "bugs.cash logo",
+    "width": 800,
+    "height": 800,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bug.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A BCH faucet in the form of a online multiplayer game! Dominate. Build. Conquer. Nectar fuels your empire. Build your army, expand your territory, and become the apex predator. Gather BCH, build your nest, and unleash your swarm.",
+  "primary": {
+    "href": "https://bugs.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

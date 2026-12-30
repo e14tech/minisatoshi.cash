@@ -1,0 +1,38 @@
+{
+  "id": "watchtower",
+  "active": true,
+  "name": "WatchTower",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Paytaca watch tower logo",
+    "width": 153,
+    "height": 158,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/watchtower.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Watchtower is specifically built as a reliable backend to typical applications that integrate with BCH blockchain. It aims to perform very well within a limited set of features that include a highly available UTXO database, webhook notification system, two-way communication through websockets, broadcast of signed transactions, HD wallet tracking, and double spend proof notifications.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://watchtower.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/paytaca/watchtower-cash?tab=readme-ov-file",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "architect-erik-e",
+  "active": true,
+  "name": "architect / erik / ;e)",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "architect logo",
+    "width": 640,
+    "height": 640,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/architect.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "An actual architect (design and construction), erik is a bitcoin designer (graphic, UX, UI) and project manager focusing on BCH adoption and circular economies, guiding the development efforts of PurelyPeer.cash. He also organized a month-long community voting bracket, which ultimately determined the preferred and adopted CashTokens logo.",
+  "credit": "architect",
+  "primary": {
+    "href": "https://purelypeer.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

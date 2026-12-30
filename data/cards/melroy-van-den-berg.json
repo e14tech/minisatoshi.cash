@@ -1,0 +1,66 @@
+{
+  "id": "melroy-van-den-berg",
+  "active": true,
+  "name": "Melroy van den Berg",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Melroy van den Berg  profile picture",
+    "width": 261,
+    "height": 261,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/melroydev.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Melroy is a software engineer & DevOps engineer with \"a lot of passion\" for his profession. He loves supporting open-source projects in his free time. Melroy has too many projects to list out.",
+  "credit": "Melroy",
+  "primary": {
+    "href": "https://melroy.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/melroyvandenberg",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    },
+    {
+      "href": "https://mastodon.melroy.org/@melroy",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Mastodon",
+      "icon": "bi bi-mastodon"
+    },
+    {
+      "href": "https://github.com/melroy89",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://gitlab.melroy.org/melroy",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    },
+    {
+      "href": "https://www.youtube.com/@melroyvandenberg",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://blog.melroy.org/index.xml",
+      "className": "fs-5r text-secondary me-2",
+      "icon": "bi bi-rss"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "salem-kode-explorer",
+  "active": true,
+  "name": "Salem Kode Explorer",
+  "header": "Explorer",
+  "tags": [
+    "Network",
+    "Explorer",
+    "CashToken"
+  ],
+  "logo": {
+    "alt": "Salem kode explorer logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A Bitcoin Cash explorer with support for CashTokens.",
+  "credit": "SalemKode",
+  "primary": {
+    "href": "https://explorer.salemkode.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

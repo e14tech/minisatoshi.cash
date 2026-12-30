@@ -1,0 +1,31 @@
+{
+  "id": "cashtoken-markets",
+  "active": true,
+  "name": "CashToken Markets",
+  "header": "Explorer",
+  "tags": [
+    "Network",
+    "Explorer",
+    "CashToken",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "CashToken Markets logo",
+    "width": 96,
+    "height": 92,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashtokenmarkets.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Designed to make Bitcoin Cash tokens easy to navigate before the rest of crypto catches on.",
+  "primary": {
+    "href": "https://cashtokenmarkets.bch-1.org/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

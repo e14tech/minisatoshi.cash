@@ -1,0 +1,31 @@
+{
+  "id": "nwb",
+  "active": true,
+  "name": "NWB",
+  "header": "FT",
+  "tags": [
+    "Community",
+    "CashToken",
+    "Cash Token",
+    "FT"
+  ],
+  "logo": {
+    "alt": "NWB logo",
+    "width": 390,
+    "height": 390,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/nwb.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "The World's Most Dangerous Token. NWB is a CashTokens project on the Bitcoin Cash network. It was launched by FurQ on BCHPump",
+  "primary": {
+    "href": "https://nwb.cash/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

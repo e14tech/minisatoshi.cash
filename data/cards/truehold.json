@@ -1,0 +1,36 @@
+{
+  "id": "truehold",
+  "active": true,
+  "name": "TrueHold",
+  "header": "Tool",
+  "tags": [
+    "Tool"
+  ],
+  "logo": {
+    "alt": "TrueHold logo",
+    "width": 1322,
+    "height": 1322,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/truehold.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Portfolio tracker that reads BCH from a public CashAddr or legacy address and counts it next to your other wallets and exchange accounts. Free to use. Closed source.",
+  "primary": {
+    "href": "https://www.truehold.xyz/track/bitcoin-cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/trueholdxyz",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

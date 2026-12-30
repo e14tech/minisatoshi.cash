@@ -1,0 +1,30 @@
+{
+  "id": "cashrain",
+  "active": false,
+  "name": "CashRain",
+  "header": "Tool",
+  "tags": [
+    "Social",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Cash rain logo",
+    "width": 460,
+    "height": 395,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashrain.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A platform where creators can foster their communities. Anyone can send BCH \"rain\" to these communities which is distributed randomly amongst the members. Built by KimDotCom.",
+  "credit": "KimDotCom",
+  "primary": {
+    "href": "https://cashrain.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

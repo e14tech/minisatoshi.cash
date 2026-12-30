@@ -1,0 +1,54 @@
+{
+  "id": "rosco-kalis",
+  "active": true,
+  "name": "Rosco Kalis",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Rosco Kalis profile picture",
+    "width": 834,
+    "height": 834,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/RoscoKalis.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Founder of Revoke.cash, a platform for managing Ethereum token allowances. He also maintains several developer tools that get a combined 50k+ monthly downloads, including truffle-plugin-verify, truffle-assertions, and CashScript. He has worked on other projects in BCH as well including the AnyHedge protocol.",
+  "credit": "Rosco Kalis",
+  "primary": {
+    "href": "https://kalis.me",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/roscokalis",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    },
+    {
+      "href": "https://github.com/rkalis",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://x.com/RoscoKalis",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "http://cloud.feedly.com/#subscription/feed/https://kalis.me/rss/",
+      "className": "fs-5r text-secondary me-2",
+      "icon": "bi bi-rss"
+    }
+  ]
+}

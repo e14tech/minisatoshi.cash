@@ -1,0 +1,46 @@
+{
+  "id": "fex-cash",
+  "active": false,
+  "name": "Fex Cash",
+  "header": "DEX",
+  "tags": [
+    "DeFi",
+    "CashToken",
+    "Cash Token",
+    "DEX"
+  ],
+  "logo": {
+    "alt": "Fex logo",
+    "width": 64,
+    "height": 64,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/fex.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "FEX is a decentralized exchange (DEX) that allows users to trade CRC20 tokens (BCMR coming soon) without the need for a third party. FEX is the abbreviation for Fair EXchange.",
+  "primary": {
+    "href": "https://fex.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "http://t.me/fexcash_disscusion",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/FexCash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ],
+  "inactiveReason": "Shut until site comes back online"
+}

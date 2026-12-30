@@ -1,0 +1,30 @@
+{
+  "id": "00tatt",
+  "active": true,
+  "name": "00TATT$",
+  "header": "Influencer",
+  "tags": [
+    "Social",
+    "Influencer"
+  ],
+  "logo": {
+    "alt": "Cheap Lightning picture",
+    "width": 222,
+    "height": 222,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/00tatt$.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Tattoo artist that does free Bitcoin Cash related tattoos in Las Vegas.",
+  "credit": "00TATT$",
+  "primary": {
+    "href": "https://x.com/00TATTS",
+    "ariaLabel": "link to X (Twitter)",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-twitter-x"
+  }
+}

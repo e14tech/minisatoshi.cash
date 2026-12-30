@@ -1,0 +1,29 @@
+{
+  "id": "bitcoin-verde",
+  "active": true,
+  "name": "Bitcoin Verde",
+  "header": "Node",
+  "tags": [
+    "Node"
+  ],
+  "logo": {
+    "alt": "Bitcoin Verde logo",
+    "width": 423,
+    "height": 312,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/verde.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A Bitcoin Cash full-node written in Java.",
+  "credit": "Project Verde",
+  "primary": {
+    "href": "https://bitcoinverde.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}
