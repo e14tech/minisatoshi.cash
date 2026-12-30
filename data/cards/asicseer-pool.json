@@ -1,0 +1,31 @@
+{
+  "id": "asicseer-pool",
+  "active": true,
+  "name": "ASICseer Pool",
+  "header": "Technical",
+  "tags": [
+    "Technical",
+    "DevTool",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Calin ASIC seer-pool logo",
+    "width": 83,
+    "height": 83,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/ASICseer.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Ultra low overhead massively scalable multi-process, multi-threaded modular Bitcoin Cash mining pool, proxy, passthrough, library and database interface in C for Linux. Features SPLNS-style payout scheme.",
+  "credit": "Calin Culianu",
+  "primary": {
+    "href": "https://github.com/cculianu/asicseer-pool",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

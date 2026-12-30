@@ -1,0 +1,44 @@
+{
+  "id": "bitcoin-out-loud",
+  "active": true,
+  "name": "Bitcoin Out Loud",
+  "header": "Media",
+  "tags": [
+    "Media",
+    "Informational"
+  ],
+  "logo": {
+    "alt": "Bitcoin out loud logo",
+    "width": 1807,
+    "height": 1933,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoinoutloud.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Bitcoin Out Loud produces informative videos covering BCH news and technical topics. The content is geared toward both beginners and experienced cryptocurrency users, with a focus on accessible and concise explanations.",
+  "credit": "John Moriarty",
+  "primary": {
+    "href": "https://youtube.com/@BitcoinOutLoud",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/BitcoinOutLoud",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://youtube.com/@BitcoinOutLoud",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    }
+  ]
+}

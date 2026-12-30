@@ -1,0 +1,28 @@
+{
+  "id": "price-widgets",
+  "active": true,
+  "name": "Price Widgets",
+  "header": "Development",
+  "tags": [
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Live coin watch logo",
+    "width": 1155,
+    "height": 1138,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/livecoinwatch.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A handy set of widgets to display price and chart data on cryptocurrencies including BCH.",
+  "primary": {
+    "href": "https://livecoinwatch.com/widgets",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

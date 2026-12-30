@@ -1,0 +1,61 @@
+{
+  "id": "no-hay-almuerzo-gratis",
+  "active": true,
+  "name": "No Hay Almuerzo Gratis",
+  "header": "Media",
+  "tags": [
+    "Media",
+    "Spanish"
+  ],
+  "logo": {
+    "alt": "No hay al muerzo gratis logo",
+    "width": 444,
+    "height": 444,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/nohayalmuerzogratis.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Somos un grupo de tipos (con una tipa llenando el cupo femenino) muy obstinados, que no se resignan a ser meros espectadores de la decadencia de la civilización bajo el fraude colosal del estatismo.",
+  "primary": {
+    "href": "https://nohayalmuerzogratis.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/AlmuerzoNo",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://youtube.com/channel/UCbn-pMEEOoIAQVU2xv2iOsA",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://x.com/AlmuerzoNo",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/almuerzono",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    },
+    {
+      "href": "https://tiktok.com/@almuerzono",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to TikTok",
+      "icon": "bi bi-tiktok"
+    }
+  ]
+}

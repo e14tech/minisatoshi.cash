@@ -1,0 +1,61 @@
+{
+  "id": "el-bitcoin",
+  "active": true,
+  "name": "El Bitcoin",
+  "header": "Media",
+  "tags": [
+    "Media",
+    "Spanish"
+  ],
+  "logo": {
+    "alt": "El bitcoin logo",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/elbitcoin.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "La primera web en español de divulgación sobre Bitcoin.",
+  "primary": {
+    "href": "https://elbitcoin.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/elbitcoinorg",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://youtube.com/@elbitcoinorg",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://x.com/elbitcoin",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/elbitcoinorg",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    },
+    {
+      "href": "https://tiktok.com/@elbitcoinorg",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to TikTok",
+      "icon": "bi bi-tiktok"
+    }
+  ]
+}

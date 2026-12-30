@@ -1,0 +1,36 @@
+{
+  "id": "bitcoin-cash-global-lotto",
+  "active": true,
+  "name": "Bitcoin Cash Global Lotto",
+  "header": "Gambling",
+  "tags": [
+    "Gambling"
+  ],
+  "logo": {
+    "alt": "BCH Global Lottery logo",
+    "width": 255,
+    "height": 255,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemCircle",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bchgloballotto.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "GlobalLotto is a sweep-stake style game where tickets are bought, and the winner receives the total value of all tickets bought minus fees. The Lotto draw takes place each week on Sundays, and ticket purchasing closes 5 minutes before the draw.",
+  "primary": {
+    "href": "https://bitcoincashgloballotto.com/?ref=9c73d74919a9a12365230d82fae6277d",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/BCHGlobalLotto",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

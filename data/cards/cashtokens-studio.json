@@ -1,0 +1,31 @@
+{
+  "id": "cashtokens-studio",
+  "active": true,
+  "name": "CashTokens Studio",
+  "header": "Tool",
+  "tags": [
+    "Technical",
+    "Tool",
+    "CashToken"
+  ],
+  "logo": {
+    "alt": "Cash tokens studio logo",
+    "width": 180,
+    "height": 180,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashTokenStudio.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A tool enabling easy creation of CashTokens including FTs and NFTs.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://cashtokens.studio",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

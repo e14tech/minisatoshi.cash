@@ -1,0 +1,36 @@
+{
+  "id": "a-fifth-of-gaming",
+  "active": true,
+  "name": "A Fifth of Gaming",
+  "header": "Gaming",
+  "tags": [
+    "Game"
+  ],
+  "logo": {
+    "alt": "A fifth of gaming logo",
+    "width": 245,
+    "height": 245,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/afog.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Automated gaming tournaments with guilds operating with Bitcoin Cash.",
+  "primary": {
+    "href": "https://afifthofgaming.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://discord.gg/x6YGy6hpcM",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Discord",
+      "icon": "bi bi-discord"
+    }
+  ]
+}

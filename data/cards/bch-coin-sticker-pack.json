@@ -1,0 +1,27 @@
+{
+  "id": "bch-coin-sticker-pack",
+  "active": true,
+  "name": "BCH Coin Sticker Pack",
+  "header": "TG Sticker Pack",
+  "tags": [
+    "Sticker"
+  ],
+  "logo": {
+    "alt": "bchcoin tg sticker logo",
+    "width": 128,
+    "height": 128,
+    "className": "card-img-small me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bchcoin.webp"
+  },
+  "titleClass": "text-break mb-0",
+  "textWrapClass": "flex-grow-1 align-self-center",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "primary": {
+    "href": "https://t.me/addstickers/bchcoin",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

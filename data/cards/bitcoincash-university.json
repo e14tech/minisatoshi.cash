@@ -1,0 +1,31 @@
+{
+  "id": "bitcoincash-university",
+  "active": true,
+  "name": "BitcoinCash University",
+  "header": "Educational",
+  "tags": [
+    "Technical",
+    "DevTool",
+    "Educational"
+  ],
+  "logo": {
+    "alt": "BCH University Logo",
+    "width": 160,
+    "height": 160,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemCircle",
+    "loading": "lazy",
+    "src": "images/Ecosystem/BCH_University.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Tutorials on how to get started coding UTXO smart contracts on Bitcoin Cash.",
+  "credit": "Sayoshi Nakamario",
+  "primary": {
+    "href": "https://www.youtube.com/@BitcoinCashUniversity",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-youtube"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "flowee-bcmr-indexer",
+  "active": true,
+  "name": "Flowee BCMR Indexer",
+  "header": "Development",
+  "tags": [
+    "DevTool",
+    "BCMR",
+    "CashToken",
+    "Cash Token"
+  ],
+  "logo": {
+    "alt": "Flowee BCMR indexer logo",
+    "width": 23,
+    "height": 24,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/flowee.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A BCMR indexer by Flowee.",
+  "credit": "flowee",
+  "primary": {
+    "href": "http://bcmr.flowee.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

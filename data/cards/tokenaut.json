@@ -1,0 +1,31 @@
+{
+  "id": "tokenaut",
+  "active": true,
+  "name": "Tokenaut",
+  "header": "NFT Explorer",
+  "tags": [
+    "NFT",
+    "CashToken",
+    "Cash Token"
+  ],
+  "logo": {
+    "alt": "Tokenaut logo",
+    "width": 192,
+    "height": 192,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/tokenaut.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Navigating the NFT projects in the CashTokens space. Contains info including minted/sold, mint price, revenue, supply, floor price, and TapSwap link.",
+  "credit": "MrZwets",
+  "primary": {
+    "href": "https://tokenaut.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

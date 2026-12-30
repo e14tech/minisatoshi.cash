@@ -1,0 +1,29 @@
+{
+  "id": "stealths-net",
+  "active": true,
+  "name": "Stealths.net",
+  "header": "Commerce",
+  "tags": [
+    "Commerce",
+    "Privacy"
+  ],
+  "logo": {
+    "alt": "Stealth.net logo",
+    "width": 350,
+    "height": 350,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/stealths.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Online merchant offering prepaid cards, gift cards, eSIM plan, and more with 0 KYC.",
+  "primary": {
+    "href": "https://stealths.net",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

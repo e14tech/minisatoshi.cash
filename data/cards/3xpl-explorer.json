@@ -1,0 +1,29 @@
+{
+  "id": "3xpl-explorer",
+  "active": true,
+  "name": "3xpl Explorer",
+  "header": "Explorer",
+  "tags": [
+    "Network",
+    "Explorer"
+  ],
+  "logo": {
+    "alt": "3xpl logo",
+    "width": 9,
+    "height": 13,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/3xpl.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Fastest ad-free universal block explorer.",
+  "primary": {
+    "href": "https://3xpl.com/bitcoin-cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

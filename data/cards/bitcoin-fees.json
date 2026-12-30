@@ -1,0 +1,50 @@
+{
+  "id": "bitcoin-fees",
+  "active": true,
+  "name": "Bitcoin Fees",
+  "header": "Informational",
+  "tags": [
+    "Network",
+    "Tool",
+    "Informational"
+  ],
+  "logo": {
+    "alt": "Bitcoin fees logo",
+    "width": 120,
+    "height": 120,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoinfees.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Simple, clean visualizer for current and historical BCH vs BTC transaction fees.",
+  "primary": {
+    "href": "https://bitcoinfees.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/bitcoinfeescash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://t.me/bitcoinfeescash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://reddit.com/r/BitcoinTxFees/",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Reddit",
+      "icon": "bi bi-reddit"
+    }
+  ]
+}

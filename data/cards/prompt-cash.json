@@ -1,0 +1,36 @@
+{
+  "id": "prompt-cash",
+  "active": true,
+  "name": "Prompt.Cash",
+  "header": "Point of Sale",
+  "tags": [
+    "POS"
+  ],
+  "logo": {
+    "alt": "Prompt.cash logo",
+    "width": 256,
+    "height": 256,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/prompt.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Non-custodial payment gateway for Bitcoin Cash with wordpress integration, utilization of PayPal APIs, and link paywalls.",
+  "primary": {
+    "href": "https://prompt.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/PromptCash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "cryptwerk",
+  "active": true,
+  "name": "Cryptwerk",
+  "header": "Merchant Map",
+  "tags": [
+    "Commerce",
+    "Map"
+  ],
+  "logo": {
+    "alt": "Cryptwerk map graphic",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemCircle",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cryptwerk.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Online directory, marketplace & map with companies, websites, stores accepting various cryptos including BCH.",
+  "primary": {
+    "href": "https://cryptwerk.com/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/cryptwerk_com",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

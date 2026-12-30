@@ -1,0 +1,67 @@
+{
+  "id": "zapit",
+  "active": true,
+  "name": "Zapit",
+  "header": "Wallet",
+  "tags": [
+    "Wallet",
+    "Game"
+  ],
+  "logo": {
+    "alt": "Zapit logo",
+    "width": 40,
+    "height": 40,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/zapit.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A multi-asset mobile and browser wallet with support for many BCH dApps. Earn Zapit tokens through use and by playing games! Supports CashTokens and SLP.",
+  "primary": {
+    "href": "https://zapit.io",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://apps.apple.com/us/app/zapit-crypto-wallet/id1558433083",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple App Store",
+      "icon": "bi bi-apple"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=io.wallet.zapit&hl=en_US",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-google-play"
+    },
+    {
+      "href": "https://chromewebstore.google.com/detail/zapit-crypto-wallet-p2p-e/fccgmnglbhajioalokbcidhcaikhlcpm?pli=1",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to plugin",
+      "icon": "bi bi-browser-chrome"
+    },
+    {
+      "href": "https://t.me/zapit_io",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/zapit_io",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/zapit_official/",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    }
+  ]
+}

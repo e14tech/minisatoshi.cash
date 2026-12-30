@@ -1,0 +1,29 @@
+{
+  "id": "hur-freelancer-project",
+  "active": true,
+  "name": "Hur Freelancer Project",
+  "header": "Communities",
+  "tags": [
+    "Informational",
+    "Social"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash flag logo",
+    "width": 2467,
+    "height": 1496,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/hur-freelancer.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A freelancing website that allows one to post their own for-hire profiles.",
+  "primary": {
+    "href": "https://hur-project.gitlab.io/hur-freelancers/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

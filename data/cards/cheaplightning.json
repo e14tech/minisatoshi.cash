@@ -1,0 +1,32 @@
+{
+  "id": "cheaplightning",
+  "active": true,
+  "name": "CheapLightning",
+  "header": "Cat",
+  "tags": [
+    "Social",
+    "Influencer",
+    "Cheapy",
+    "Cheap Lightning"
+  ],
+  "logo": {
+    "alt": "Cheap Lightning picture",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cheaplightning.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Meow. The BitcoinCat. Also Chief Sanitary Engineer at the Bitcoin Cash Foundation.",
+  "credit": "CheapLightning",
+  "primary": {
+    "href": "https://x.com/cheaplightning?lang=en",
+    "ariaLabel": "link to X (Twitter)",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-twitter-x"
+  }
+}

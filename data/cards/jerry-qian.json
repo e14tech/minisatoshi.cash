@@ -1,0 +1,49 @@
+{
+  "id": "jerry-qian",
+  "active": true,
+  "name": "Jerry Qian",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Jerry Qian logo",
+    "width": 768,
+    "height": 768,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/jerryqian.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A BCH Developer. Creator of OPTN Wallet and Bitcoin Bay meetups.",
+  "credit": "Jerry Qian",
+  "primary": {
+    "href": "https://github.com/lightswarm124",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/jerry-qian-4ba2a79a",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    },
+    {
+      "href": "https://x.com/Lightswarm",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://github.com/lightswarm124",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

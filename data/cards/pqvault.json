@@ -1,0 +1,37 @@
+{
+  "id": "pqvault",
+  "active": true,
+  "name": "PQVault",
+  "header": "Wallet",
+  "tags": [
+    "Wallet"
+  ],
+  "logo": {
+    "alt": "PQVault logo",
+    "width": 256,
+    "height": 256,
+    "className": "card-img-standard ecosystemRound me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/pqvault.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A non-custodial web wallet that locks Bitcoin Cash and CashTokens in post-quantum vault contracts.",
+  "credit": "mainnet-pat",
+  "primary": {
+    "href": "https://pqvault.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/mainnet-pat/pq-vault",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fernando-pelliccioni",
+  "active": true,
+  "name": "Fernando Pelliccioni",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Fernando Pelliccioni logo",
+    "width": 287,
+    "height": 277,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/fernando.jpg?v=0.02"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Fernando's noteworthy contributions to the programming field have earned him the “Senator Domingo Faustino Sarmiento” Honorable Mention, a highly esteemed recognition by the Argentine Parliament. Currently, Fernando is a Staff Engineer with the C++ Alliance and maintains and contributes to several key Bitcoin and Bitcoin Cash node implementations, including Knuth and Bitcoin Cash Node (BCHN).",
+  "credit": "Fernando Pelliccioni",
+  "primary": {
+    "href": "https://componentsprogramming.com/about-me",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/fernandopelliccioni",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    },
+    {
+      "href": "https://github.com/fpelliccioni",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://gitlab.com/fpelliccioni",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

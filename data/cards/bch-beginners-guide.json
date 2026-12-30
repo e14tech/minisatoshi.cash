@@ -1,0 +1,34 @@
+{
+  "id": "bch-beginners-guide",
+  "active": true,
+  "name": "BCH Beginners Guide",
+  "header": "Educational",
+  "tags": [
+    "Informational",
+    "Educational",
+    "FAQ",
+    "China",
+    "Chinese",
+    "Taiwan"
+  ],
+  "logo": {
+    "alt": "BCH Taiwan logo",
+    "width": 240,
+    "height": 240,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemCircle",
+    "loading": "lazy",
+    "src": "images/Ecosystem/twbch.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A host of resources including the basis and history of BCH, information on hardware and software wallets, a list of BCH merchants, and a list of helpful BCH resources!",
+  "credit": "Gordon Lin",
+  "primary": {
+    "href": "https://news.twbitcoin.cash/start-here/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

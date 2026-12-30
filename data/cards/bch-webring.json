@@ -1,0 +1,28 @@
+{
+  "id": "bch-webring",
+  "active": true,
+  "name": "BCH Webring",
+  "header": "Community",
+  "tags": [
+    "Community"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A group of Bitcoin Cash related websites forming a web ring,",
+  "primary": {
+    "href": "https://bchwebring.com/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

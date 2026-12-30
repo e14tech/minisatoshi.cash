@@ -1,0 +1,49 @@
+{
+  "id": "zapit-s-p2p-exchange",
+  "active": true,
+  "name": "Zapit's P2P Exchange",
+  "header": "P2P Exchange",
+  "tags": [
+    "DeFi",
+    "DEX"
+  ],
+  "logo": {
+    "alt": "Zapit logo",
+    "width": 40,
+    "height": 40,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/zapit.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Buy and sell without a central authority. No KYC, non-custodial escrow, floating prices, flexible payment methods, and private payments",
+  "primary": {
+    "href": "https://zapit.io/p2p-exchange",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/zapit_io",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/zapit_io",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/zapit_official/",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "futurebitcoin-cash",
+  "active": true,
+  "name": "FutureBitcoin.Cash",
+  "header": "dApp, DeFi",
+  "tags": [
+    "dApp"
+  ],
+  "logo": {
+    "alt": "Future cash logo",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/futurebch.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Time-locked BCH CashToken future series.",
+  "credit": "2qx",
+  "primary": {
+    "href": "https://futurebitcoin.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

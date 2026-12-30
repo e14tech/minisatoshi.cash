@@ -1,0 +1,31 @@
+{
+  "id": "bitcoin-cash-podcast-faq",
+  "active": true,
+  "name": "Bitcoin Cash Podcast FAQ",
+  "header": "FAQ",
+  "tags": [
+    "Informational",
+    "Educational",
+    "FAQ"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash Podcast logo",
+    "width": 300,
+    "height": 300,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/BCHPodcast.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "An extensive FAQ provided by the Bitcoin Cash Podcast.",
+  "credit": "Jeremy",
+  "primary": {
+    "href": "https://bitcoincashpodcast.com/faqs",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

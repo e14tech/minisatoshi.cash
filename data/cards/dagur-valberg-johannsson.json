@@ -1,0 +1,61 @@
+{
+  "id": "dagur-valberg-johannsson",
+  "active": true,
+  "name": "Dagur Valberg Johannsson",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Dagur logo",
+    "width": 300,
+    "height": 300,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/dagur.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Creator of BIP-100, later implementing the CashTokens update, enabling decentralized finance on the Bitcoin Cash chain. Dagur's contributions to bitcoin development over the past 8 years include in Bitcoin Unlimited, Bitcoin Cash Node, VotePeer, and Flipstarter. He is the CEO of Riften Labs.",
+  "credit": "dagurval",
+  "primary": {
+    "href": "https://valbergconsulting.no",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/dagur",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    },
+    {
+      "href": "https://x.com/dagur",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://www.youtube.com/@valbergconsulting",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://github.com/dagurval",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://gitlab.com/dagurval",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

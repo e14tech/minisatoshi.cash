@@ -1,0 +1,49 @@
+{
+  "id": "bch-bliss",
+  "active": true,
+  "name": "BCH Bliss",
+  "header": "Conference",
+  "tags": [
+    "Conference"
+  ],
+  "logo": {
+    "alt": "BCH bliss logo",
+    "width": 823,
+    "height": 841,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bch-bliss-heart.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A developer-centric conference for Bitcoin Cash. Hosted in Ljublijana, Slovenia.",
+  "credit": "Jeremy",
+  "primary": {
+    "href": "https://bliss.cash/2025",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/bchbliss",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/bchbliss",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://reddit.com/user/bchbliss",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Reddit",
+      "icon": "bi bi-reddit"
+    }
+  ]
+}

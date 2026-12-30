@@ -1,0 +1,30 @@
+{
+  "id": "bitcoin-cash-faq",
+  "active": true,
+  "name": "Bitcoin Cash FAQ",
+  "header": "FAQ",
+  "tags": [
+    "Informational",
+    "Educational",
+    "FAQ"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash FAQ logo",
+    "width": 115,
+    "height": 115,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/BCHFAQ.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A handy FAQ for all kinds of questions about Bitcoin Cash.",
+  "primary": {
+    "href": "https://bchfaq.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

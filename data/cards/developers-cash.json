@@ -1,0 +1,30 @@
+{
+  "id": "developers-cash",
+  "active": true,
+  "name": "Developers.Cash",
+  "header": "Development",
+  "tags": [
+    "Informational",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Developers.cash logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Useful developer resources for building the Internet of Cash.",
+  "credit": "Jim Hamill",
+  "primary": {
+    "href": "https://developers.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

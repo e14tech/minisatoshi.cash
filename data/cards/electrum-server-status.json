@@ -1,0 +1,30 @@
+{
+  "id": "electrum-server-status",
+  "active": true,
+  "name": "Electrum Server Status",
+  "header": "Network",
+  "tags": [
+    "Network",
+    "Tool",
+    "Node"
+  ],
+  "logo": {
+    "alt": "1209k logo",
+    "width": 250,
+    "height": 250,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/1209k.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A 1209k hosted list of electrum servers including info, status, and uptime.",
+  "primary": {
+    "href": "https://1209k.com/bitcoin-eye/ele.php?chain=bch",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

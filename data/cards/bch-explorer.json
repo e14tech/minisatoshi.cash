@@ -1,0 +1,30 @@
+{
+  "id": "bch-explorer",
+  "active": true,
+  "name": "BCH Explorer",
+  "header": "Explorer",
+  "tags": [
+    "Network",
+    "Explorer"
+  ],
+  "logo": {
+    "alt": "Melroy BCH explorer logo",
+    "width": 326,
+    "height": 326,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/melroy.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A clean visualization block and mempool explorer for BCH with additional statistics.",
+  "credit": "Melroy",
+  "primary": {
+    "href": "https://bchexplorer.cash/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

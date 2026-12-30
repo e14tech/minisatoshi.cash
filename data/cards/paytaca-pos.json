@@ -1,0 +1,44 @@
+{
+  "id": "paytaca-pos",
+  "active": true,
+  "name": "Paytaca POS",
+  "header": "Point of Sale",
+  "tags": [
+    "POS",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Paytaca POS logo",
+    "width": 513,
+    "height": 606,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/paytacaPOS.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Point-of-sale (POS) app for receiving BCH payments that works in tight integration with the Paytaca wallet app. The merchant's Paytaca wallet can be linked to multiple POS instances in multiple devices. The POS device is receive-only while all payments go to the linked merchant wallet.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://www.paytaca.com/applications/pos",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.paytaca.pos&hl=en_US",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Android app",
+      "icon": "bi bi-google-play"
+    },
+    {
+      "href": "https://github.com/paytaca/paytaca-pos",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

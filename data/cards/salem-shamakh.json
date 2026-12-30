@@ -1,0 +1,55 @@
+{
+  "id": "salem-shamakh",
+  "active": true,
+  "name": "Salem Shamakh",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Salem Shamkh profile picture",
+    "width": 326,
+    "height": 325,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/salemkode.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A web developer working with a variety of technologies, including React, Next.js, Vue.js, Nuxt.js, Node.js, JavaScript, TypeScript, Vite, CSS, and more. He created numerous explorers for Bitcoin Cash including for CashTokens and SLP tokens.",
+  "credit": "SalemKode",
+  "primary": {
+    "href": "https://www.salemkode.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/salemkode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://github.com/salemkode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://gitlab.com/salemkode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    },
+    {
+      "href": "https://t.me/salemkode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    }
+  ]
+}

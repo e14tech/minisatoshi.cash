@@ -1,0 +1,76 @@
+{
+  "id": "bitcoin-cash-taiwan-online-shop",
+  "active": true,
+  "name": "Bitcoin Cash Taiwan Online Shop (比特幣現金台灣電商)",
+  "header": "Commerce",
+  "tags": [
+    "Commerce",
+    "China",
+    "Chinese",
+    "Taiwan"
+  ],
+  "logo": {
+    "alt": "BCH Taiwan logo",
+    "width": 240,
+    "height": 240,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/twbch.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Taiwanese online stores that accept Bitcoin Cash payments.",
+  "credit": "Gordon Lin",
+  "primary": {
+    "href": "https://twbitcoin.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/twbitcoincash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://youtube.com/@gordonlin2023",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://x.com/twbitcoincash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://instagram.com/twbitcoincash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Instagram",
+      "icon": "bi bi-instagram"
+    },
+    {
+      "href": "https://facebook.com/twbitcoincash",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Facebook",
+      "icon": "bi bi-facebook"
+    },
+    {
+      "href": "https://line.me/R/ti/p/@623bcttw",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Line",
+      "icon": "bi bi-line"
+    },
+    {
+      "href": "https://line.me/ti/g2/VIUuSU3k3k8Efp7C-CV-xWPM6J3vCHJByC2pOw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Line",
+      "icon": "bi bi-line"
+    }
+  ]
+}

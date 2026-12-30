@@ -1,0 +1,31 @@
+{
+  "id": "airdrop-tool",
+  "active": true,
+  "name": "Airdrop Tool",
+  "header": "Tool",
+  "tags": [
+    "DevTool",
+    "Tool",
+    "CashToken"
+  ],
+  "logo": {
+    "alt": "Airdrop tool logo",
+    "width": 360,
+    "height": 360,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/CashTokens.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A handy Javascript program to airdrop fungible tokens to NFT holders!",
+  "credit": "MrZwets",
+  "primary": {
+    "href": "https://github.com/mr-zwets/airdrop-tool",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

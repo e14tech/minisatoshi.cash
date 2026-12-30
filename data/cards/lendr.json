@@ -1,0 +1,30 @@
+{
+  "id": "lendr",
+  "active": true,
+  "name": "Lendr",
+  "header": "DeFi",
+  "tags": [
+    "DeFi",
+    "dApp"
+  ],
+  "logo": {
+    "alt": "Lendr logo",
+    "width": 180,
+    "height": 180,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/lendr.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Non-custodial peer-to-peer lending market for borrowing stablecoins against BCH or CashToken collateral, with no KYC.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://lendr.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "bitcoin-cash-network-upgrades",
+  "active": true,
+  "name": "Bitcoin Cash Network Upgrades",
+  "header": "Informational",
+  "tags": [
+    "Informational",
+    "Educational"
+  ],
+  "logo": {
+    "alt": "Bitcoin Cash Network Upgrades graphic",
+    "width": 664,
+    "height": 721,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/UpgradeHistory.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "The full upgrade history of the Bitcoin Cash blockchain since 2009 in addition to upgrades planned and in discussion.",
+  "credit": "minisatoshi",
+  "primary": {
+    "href": "https://minisatoshi.cash/upgrade-history",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

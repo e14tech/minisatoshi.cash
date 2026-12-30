@@ -1,0 +1,63 @@
+{
+  "id": "paytaca-talks",
+  "active": true,
+  "name": "Paytaca Talks",
+  "header": "Media",
+  "tags": [
+    "Media",
+    "Informational",
+    "Social"
+  ],
+  "logo": {
+    "alt": "Paytaca Talks logo",
+    "width": 300,
+    "height": 300,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/paytacatalks.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Talks that highlight Paytaca's journey towards global Bitcoin Cash adoption.",
+  "credit": "Paytaca",
+  "primary": {
+    "href": "https://www.paytaca.com/podcast",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/PaytacaWalletApp",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://www.youtube.com/@paytaca",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://x.com/_paytaca_",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://open.spotify.com/show/3ntwfrqtUG8IRJdmteKD22?si=16a3f49e77bd4ef8",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Spotify",
+      "icon": "bi bi-spotify"
+    },
+    {
+      "href": "https://podcasts.apple.com/us/podcast/paytaca-talks/id1658456223",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple Podcasts",
+      "icon": "bi bi-mic"
+    }
+  ]
+}

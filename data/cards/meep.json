@@ -1,0 +1,30 @@
+{
+  "id": "meep",
+  "active": true,
+  "name": "Meep",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Meep logo",
+    "width": 337,
+    "height": 320,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/meep.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Meep is a command line Bitcoin Cash script debugger.",
+  "credit": "OP_Return",
+  "primary": {
+    "href": "https://github.com/gcash/meep",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

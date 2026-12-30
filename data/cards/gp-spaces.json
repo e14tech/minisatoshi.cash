@@ -1,0 +1,62 @@
+{
+  "id": "gp-spaces",
+  "active": true,
+  "name": "GP Spaces",
+  "header": "Media",
+  "tags": [
+    "Technical",
+    "Media"
+  ],
+  "logo": {
+    "alt": "General protocols spaces logo",
+    "width": 100,
+    "height": 100,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/GeneralProtocols.svg?v=2"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Weekly technical discussions hosted by General Protocols.",
+  "credit": "General Protocols",
+  "primary": {
+    "href": "https://generalprotocols.com/spaces",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://youtube.com/@generalprotocols",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to youtube",
+      "icon": "bi bi-youtube"
+    },
+    {
+      "href": "https://x.com/GeneralProtocol",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://podcasts.apple.com/us/podcast/gp-spaces/id1797937833",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple Podcasts",
+      "icon": "bi bi-mic"
+    },
+    {
+      "href": "https://open.spotify.com/show/1r8id7a5QOzDY2q3xsbXZH",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Spotify",
+      "icon": "bi bi-spotify"
+    },
+    {
+      "href": "https://music.amazon.com/podcasts/a4dc5076-e42e-4dbe-8dfc-9e1bc9611d2c/gp-spaces",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Amazon (or Amazon service)",
+      "icon": "bi bi-amazon"
+    }
+  ]
+}

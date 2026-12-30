@@ -1,0 +1,28 @@
+{
+  "id": "bitpay-charity-directory",
+  "active": true,
+  "name": "Bitpay Charity Directory",
+  "header": "Charity",
+  "tags": [
+    "Charity"
+  ],
+  "logo": {
+    "alt": "Bitpay logo",
+    "width": 1200,
+    "height": 1200,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitpay.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Directory of charitable organizations using Bitpay to accept crypto.",
+  "primary": {
+    "href": "https://bitpay.com/directory/nonprofits",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "why-bitcoin-cash",
+  "active": true,
+  "name": "Why Bitcoin Cash",
+  "header": "Informational",
+  "tags": [
+    "Informational",
+    "Educational"
+  ],
+  "logo": {
+    "alt": "Why Bitcoin Cash logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/whybitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A website built by KimDotCom highlighting Bitcoin Cash's advantages over Bitcoin Core.",
+  "credit": "KimDotCom",
+  "primary": {
+    "href": "https://whybitcoincash.com",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

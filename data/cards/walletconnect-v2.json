@@ -1,0 +1,31 @@
+{
+  "id": "walletconnect-v2",
+  "active": true,
+  "name": "WalletConnect v2",
+  "header": "Development",
+  "tags": [
+    "DevTool",
+    "Wallet",
+    "Wallet Connect"
+  ],
+  "logo": {
+    "alt": "Wallet Connect logo",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/walletconect.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A protocol allowing wallets to connect with dApps and other web3 applications.",
+  "credit": "mainnet-pat",
+  "primary": {
+    "href": "https://github.com/mainnet-pat/wc2-bch-bcr",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "opreturn",
+  "active": true,
+  "name": "OPReturn",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "OPReturn logo",
+    "width": 640,
+    "height": 640,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/opreturn.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A software developer with a deep appreciation for freedom, privacy and P2P cash. He has recently relaunched the BCHD node and developed a WalletConnect plugin for the Electron Cash wallet.",
+  "credit": "OPReturn",
+  "primary": {
+    "href": "https://opreturn.me",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://github.com/OPReturnCode",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

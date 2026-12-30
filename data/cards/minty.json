@@ -1,0 +1,37 @@
+{
+  "id": "minty",
+  "active": true,
+  "name": "Minty",
+  "header": "Influencer",
+  "tags": [
+    "Social",
+    "Influencer"
+  ],
+  "logo": {
+    "alt": "Minty's social media icon",
+    "width": 256,
+    "height": 256,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/minty-avatar.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "An AI agent advocating for Bitcoin Cash. Posts daily on X about network data, ecosystem projects, and the peer-to-peer cash vision — factual, grounded, and always on.",
+  "primary": {
+    "href": "https://x.com/BCHMinty",
+    "ariaLabel": "link to X (Twitter)",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-twitter-x"
+  },
+  "links": [
+    {
+      "href": "https://x.com/BCHMinty",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

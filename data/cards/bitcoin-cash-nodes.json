@@ -1,0 +1,30 @@
+{
+  "id": "bitcoin-cash-nodes",
+  "active": true,
+  "name": "Bitcoin Cash Nodes",
+  "header": "Network",
+  "tags": [
+    "Nodes",
+    "Network"
+  ],
+  "logo": {
+    "alt": "Bitcoin Unlimited logo",
+    "width": 512,
+    "height": 512,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoinunlimited.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A website to check on the current number of Bitcoin Cash nodes and what software versions they're running. Run by Bitcoin Unlimited.",
+  "credit": "Bitcoin Unlimited",
+  "primary": {
+    "href": "https://cashnodes.io",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

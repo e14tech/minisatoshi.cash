@@ -1,0 +1,49 @@
+{
+  "id": "bitcoin-cash-register",
+  "active": true,
+  "name": "Bitcoin Cash Register",
+  "header": "Point of Sale",
+  "tags": [
+    "POS"
+  ],
+  "logo": {
+    "alt": "Bitcoin.com logo",
+    "width": 717,
+    "height": 813,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/register.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A lightweight iOS and Android point of sale application for Bitcoin Cash.",
+  "credit": "Bitcoin.com",
+  "primary": {
+    "href": "https://bitcoin.com/bitcoin-cash-register",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://apps.apple.com/us/app/bitcoin-cash-register/id1460652887",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Apple App Store",
+      "icon": "bi bi-apple"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.bitcoin.merchant.app&pli=1",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Andoid Play Store",
+      "icon": "bi bi-android"
+    },
+    {
+      "href": "https://github.com/Bitcoin-com/bitcoin-cash-merchant-ios",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

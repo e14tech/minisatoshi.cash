@@ -1,0 +1,29 @@
+{
+  "id": "fork-lol",
+  "active": true,
+  "name": "Fork.lol",
+  "header": "Network",
+  "tags": [
+    "Network",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Fork.lol logo",
+    "width": 128,
+    "height": 128,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/forklol.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Bitcoin and Bitcoin Cash network statistics including Rewards, Blocks, Txs, PoW, Security, and more.",
+  "primary": {
+    "href": "https://fork.lol",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

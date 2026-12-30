@@ -1,0 +1,30 @@
+{
+  "id": "minisatoshi-cash",
+  "active": true,
+  "name": "Minisatoshi.Cash",
+  "header": "Informational",
+  "tags": [
+    "Informational",
+    "Educational"
+  ],
+  "logo": {
+    "alt": "minisatoshi favicon",
+    "width": 550,
+    "height": 550,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "favicon/favicon.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "An easy site to answer the question \"What is Bitcoin Cash?\" in addition to a number of helpful resources including BCH's upgrade history and detail, a broad ecosystem page, and an expansive branding page containing logos, stickers, graphics, memes, and more. Learn about the freedom revolution!",
+  "credit": "minisatoshi",
+  "primary": {
+    "href": "https://minisatoshi.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

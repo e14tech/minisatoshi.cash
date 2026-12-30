@@ -1,0 +1,39 @@
+{
+  "id": "the-journal-of-global-surgery-one",
+  "active": true,
+  "name": "The Journal of Global Surgery (ONE)",
+  "header": "Tool",
+  "tags": [
+    "Charity",
+    "Medicine",
+    "Hospital",
+    "Tool"
+  ],
+  "logo": {
+    "alt": "Journal One logo",
+    "width": 200,
+    "height": 200,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/JOGS.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "The first ever community-funded, peer-review, open-access, equitable scientific journal - dedicated to global surgery. Powered by Bitcoin Cash.",
+  "primary": {
+    "href": "https://jogs.one/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/jogs_one",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "amc-theaters",
+  "active": true,
+  "name": "AMC Theaters",
+  "header": "Commerce",
+  "tags": [
+    "Commerce"
+  ],
+  "logo": {
+    "alt": "AMC Theaters logo",
+    "width": 220,
+    "height": 86,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/amc.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "One of the largest movie theater brands in the United States. Buy your tickets through the app or website with BCH!",
+  "primary": {
+    "href": "https://amctheatres.com/pay-your-way",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

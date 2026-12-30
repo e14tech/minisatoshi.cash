@@ -1,0 +1,46 @@
+{
+  "id": "guanaco",
+  "active": true,
+  "name": "Guanaco",
+  "header": "DEX",
+  "tags": [
+    "dApp",
+    "DeFi",
+    "CashToken",
+    "Cash Token",
+    "DEX"
+  ],
+  "logo": {
+    "alt": "Guanaco logo",
+    "width": 400,
+    "height": 400,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/guanaco.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A decentralized exchange built natively on Bitcoin Cash L1 for swapping BCH and CashTokens and providing liquidity through on-chain pools.",
+  "primary": {
+    "href": "https://www.guanaco.fi/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/guanacofi",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    },
+    {
+      "href": "https://x.com/GuanacoFi",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    }
+  ]
+}

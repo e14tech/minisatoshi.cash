@@ -1,0 +1,36 @@
+{
+  "id": "bquest",
+  "active": true,
+  "name": "BQuest",
+  "header": "Commerce",
+  "tags": [
+    "Commerce"
+  ],
+  "logo": {
+    "alt": "Bquest logo",
+    "width": 117,
+    "height": 123,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bquest.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Platform enabling South Africans to purchase airtime and data vouchers, electricity vouchers, water vouchers and SnapScan/Pick'nPay, all with BCH.",
+  "primary": {
+    "href": "https://bquest.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://t.me/bitgreecom",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Telegram",
+      "icon": "bi bi-telegram"
+    }
+  ]
+}

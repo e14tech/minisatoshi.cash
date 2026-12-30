@@ -1,0 +1,37 @@
+{
+  "id": "marius-kjeldahl",
+  "active": true,
+  "name": "Marius Kjeldahl",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Marius Kjeldahl logo",
+    "width": 402,
+    "height": 505,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/marius.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Marius is a software engineer and entrepreneur across industries including gaming, banking, venture, trading, and edtech. He is the founder of Oliasoft a former co-founder of Funcom, Secana/Paynet, Snap TV, and Kahoot, and has worked in finance (NBIM, Teknoinvest, Proventure). He is currently developing a zaps alternative for BCH on nostr.",
+  "credit": "Marius Kjeldahl",
+  "primary": {
+    "href": "https://blog.oliasoft.com/author/marius-kjeldahl-chief-technology-officer-at-oliasoft",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://linkedin.com/in/mariuskjeldahl",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to LinkedIn",
+      "icon": "bi bi-linkedin"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pos-cash",
+  "active": true,
+  "name": "POS.Cash",
+  "header": "Point of Sale",
+  "tags": [
+    "POS"
+  ],
+  "logo": {
+    "alt": "POS logo",
+    "width": 177,
+    "height": 149,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/pos.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A simple, lightweight web point of sale application.",
+  "primary": {
+    "href": "https://pos.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

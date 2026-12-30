@@ -1,0 +1,49 @@
+{
+  "id": "jonathan-silverblood",
+  "active": true,
+  "name": "Jonathan Silverblood",
+  "header": "Developer",
+  "tags": [
+    "Developer"
+  ],
+  "logo": {
+    "alt": "Jonathan Silverblood logo",
+    "width": 260,
+    "height": 260,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/jonathan.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Jonathan has extensive experience in software development including website, mobile, database, and library development, and network and systems administration. He created and maintains two key BCH standards, Cash ID and Cash Accounts, as well as full implementations of each. Jonathan is a software developer at General Protocols and a host of BCH Bliss.",
+  "credit": "Jonathan Silverblood",
+  "primary": {
+    "href": "https://x.com/monsterbitar",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://x.com/monsterbitar",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to X (Twitter)",
+      "icon": "bi bi-twitter-x"
+    },
+    {
+      "href": "https://github.com/monsterbitar",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    },
+    {
+      "href": "https://gitlab.com/monsterbitar",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

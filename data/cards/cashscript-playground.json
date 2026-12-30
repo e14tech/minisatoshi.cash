@@ -1,0 +1,29 @@
+{
+  "id": "cashscript-playground",
+  "active": true,
+  "name": "CashScript Playground",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "CashScript logo",
+    "width": 107,
+    "height": 185,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashscript.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "An online editor for writing, compiling, and testing CashScript smart contracts for Bitcoin Cash right in the browser.",
+  "primary": {
+    "href": "https://playground.cashscript.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

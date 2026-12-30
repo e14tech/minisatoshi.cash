@@ -1,0 +1,31 @@
+{
+  "id": "lift-token",
+  "active": true,
+  "name": "LIFT Token",
+  "header": "FT",
+  "tags": [
+    "Community",
+    "CashToken",
+    "Cash Token",
+    "FT"
+  ],
+  "logo": {
+    "alt": "LIFT token logo",
+    "width": 292,
+    "height": 337,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/paytaca.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "The Paytaca LIFT token (Leveraging Incentives for Financial Transformation) symbolizes the collective effort to advance Bitcoin Cash adoption. Each token represents an individual's contribution toward moving BCH upward and forward, fostering a sense of community and shared purpose. LIFT offers participants access to ecosystem benefits such as exclusive app features, reduced fees, and a voice in shaping the ecosystem.",
+  "primary": {
+    "href": "https://www.paytaca.com/token",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

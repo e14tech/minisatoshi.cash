@@ -1,0 +1,33 @@
+{
+  "id": "bcmr-token-explorer",
+  "active": true,
+  "name": "BCMR Token Explorer",
+  "header": "Explorer",
+  "tags": [
+    "Network",
+    "Tool",
+    "Explorer",
+    "CashToken",
+    "BCMR"
+  ],
+  "logo": {
+    "alt": "BCMR Token Explorer logo",
+    "width": 788,
+    "height": 788,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bitcoincash.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A BCMR Token explorer for Cashtokens by Mathieu Geukens.",
+  "credit": "MrZwets",
+  "primary": {
+    "href": "https://tokenexplorer.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

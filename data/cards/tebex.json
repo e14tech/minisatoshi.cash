@@ -1,0 +1,28 @@
+{
+  "id": "tebex",
+  "active": true,
+  "name": "Tebex",
+  "header": "Point of Sale",
+  "tags": [
+    "POS"
+  ],
+  "logo": {
+    "alt": "Tebex logo",
+    "width": 108,
+    "height": 110,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/tebex.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "An all-in-one point of sale platform for game studios and game servers. Rockstar, Hypixel, and more use Tebex as their payment processor. Accepts crypto.",
+  "primary": {
+    "href": "https://tebex.io",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

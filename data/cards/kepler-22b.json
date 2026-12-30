@@ -1,0 +1,30 @@
+{
+  "id": "kepler-22b",
+  "active": true,
+  "name": "Kepler-22b",
+  "header": "Game",
+  "tags": [
+    "Game",
+    "CashToken",
+    "Cash Token"
+  ],
+  "logo": {
+    "alt": "Kepler-22b logo",
+    "width": 160,
+    "height": 160,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/kepler22b.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "On-chain space-colony strategy game built on CashTokens.",
+  "primary": {
+    "href": "https://www.kepler22b.xyz/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

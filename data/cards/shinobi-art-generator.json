@@ -1,0 +1,30 @@
+{
+  "id": "shinobi-art-generator",
+  "active": true,
+  "name": "Shinobi Art Generator",
+  "header": "Development",
+  "tags": [
+    "Technical",
+    "Tool",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "Shinobi art generator logo",
+    "width": 174,
+    "height": 329,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/shinobi.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A fork of the excellent HashLips Art Engine to support BCH Cash Tokens created by the Cash Ninjas team.",
+  "primary": {
+    "href": "https://github.com/cashninjas/shinobi-art-engine",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  }
+}

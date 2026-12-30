@@ -1,0 +1,37 @@
+{
+  "id": "token-burner",
+  "active": true,
+  "name": "Token Burner",
+  "header": "Tool",
+  "tags": [
+    "Tool",
+    "CashToken"
+  ],
+  "logo": {
+    "alt": "Token burner logo",
+    "width": 300,
+    "height": 300,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0 ecosystemRound",
+    "loading": "lazy",
+    "src": "images/Ecosystem/burner.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "Provably burn CashTokens on the Bitcoin Cash blockchain with the burner contract.",
+  "primary": {
+    "href": "https://tokenburner.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  },
+  "links": [
+    {
+      "href": "https://gitlab.com/dagurval/contract-burner",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}

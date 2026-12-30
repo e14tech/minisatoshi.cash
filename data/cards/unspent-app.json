@@ -1,0 +1,29 @@
+{
+  "id": "unspent-app",
+  "active": true,
+  "name": "Unspent.App",
+  "header": "dApp, DeFi",
+  "tags": [
+    "dApp"
+  ],
+  "logo": {
+    "alt": "Unspent logo",
+    "width": 600,
+    "height": 360,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/unspentphi.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Decentralized finance using unspent transaction unlocking script. Create perpetuity contracts paid out at regular intervals.",
+  "credit": "2qx",
+  "primary": {
+    "href": "https://unspent.app/",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

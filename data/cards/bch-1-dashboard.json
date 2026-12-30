@@ -1,0 +1,29 @@
+{
+  "id": "bch-1-dashboard",
+  "active": true,
+  "name": "BCH-1 Dashboard",
+  "header": "Crowdfunding",
+  "tags": [
+    "Crowdfunding",
+    "Informational"
+  ],
+  "logo": {
+    "alt": "BCH-1 logo",
+    "width": 256,
+    "height": 256,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/bch-1.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": false,
+  "description": "A dashboard that tracks Bitcoin Cash ecosystem funding, including Flipstarter and FundMe campaigns, plus project activity and Core Fund proposals.",
+  "primary": {
+    "href": "https://dashboard.bch-1.org",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

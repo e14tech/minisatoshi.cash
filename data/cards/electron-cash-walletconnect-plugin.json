@@ -1,0 +1,32 @@
+{
+  "id": "electron-cash-walletconnect-plugin",
+  "active": true,
+  "name": "Electron Cash WalletConnect Plugin",
+  "header": "Tool, DeFi",
+  "tags": [
+    "Tool",
+    "DeFi"
+  ],
+  "logo": {
+    "alt": "OPReturn logo",
+    "width": 640,
+    "height": 640,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/opreturn.jpg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "Electron Cash Wallet Connect V2 is a plugin that enables WalletConnect functionality inside Electron Cash.",
+  "credit": "OPReturn",
+  "links": [
+    {
+      "href": "https://github.com/OPReturnCode/Electron-Cash-Wallet-Connect",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Github",
+      "icon": "bi bi-github"
+    }
+  ]
+}

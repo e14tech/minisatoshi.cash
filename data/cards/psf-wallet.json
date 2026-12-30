@@ -1,0 +1,30 @@
+{
+  "id": "psf-wallet",
+  "active": true,
+  "name": "PSF Wallet",
+  "header": "Wallet",
+  "tags": [
+    "Wallet",
+    "SLP"
+  ],
+  "logo": {
+    "alt": "Permissionless Software Foundation logo",
+    "width": 512,
+    "height": 512,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/psf.webp"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A web wallet with SLP support.",
+  "credit": "PSF",
+  "primary": {
+    "href": "https://bchn-wallet.fullstack.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

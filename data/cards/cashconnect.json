@@ -1,0 +1,31 @@
+{
+  "id": "cashconnect",
+  "active": true,
+  "name": "CashConnect",
+  "header": "Development",
+  "tags": [
+    "DevTool",
+    "Wallet",
+    "Wallet Connect"
+  ],
+  "logo": {
+    "alt": "Cash connect logo",
+    "width": 924,
+    "height": 1160,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/cashconnect.svg?v=0.01"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "CashConnect is much more secure for the end user compared to WalletConnect. By using Libauth tamplates, wallets can recognize the smart contract the user is about to interact wiht & under which specific parameters. CashConnect = CashRPC + WalletConnect",
+  "credit": "Jim Hamill",
+  "primary": {
+    "href": "https://gitlab.com/developers.cash/cashconnect-temp",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

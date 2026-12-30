@@ -1,0 +1,34 @@
+{
+  "id": "tapswap",
+  "active": true,
+  "name": "TapSwap",
+  "header": "DEX",
+  "tags": [
+    "DeFi",
+    "CashToken",
+    "Cash Token",
+    "DEX"
+  ],
+  "logo": {
+    "alt": "Tap Swap logo",
+    "width": 234,
+    "height": 260,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "id": "tapswap",
+    "srcLight": "images/Ecosystem/tapswap-light.svg",
+    "srcDark": "images/Ecosystem/tapswap-dark.svg"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "A decentralized exchange for CashTokens.",
+  "credit": "mainnet-pat",
+  "primary": {
+    "href": "https://tapswap.cash",
+    "ariaLabel": "Primary link",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0",
+    "label": "Visit"
+  }
+}

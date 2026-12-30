@@ -1,0 +1,41 @@
+{
+  "id": "cashid",
+  "active": true,
+  "name": "CashID",
+  "header": "Development",
+  "tags": [
+    "DeFi",
+    "CashToken",
+    "Cash Token",
+    "DEX",
+    "DevTool"
+  ],
+  "logo": {
+    "alt": "CashID logo",
+    "width": 48,
+    "height": 48,
+    "className": "card-img-standard me-sm-3 mb-3 mb-sm-0",
+    "loading": "lazy",
+    "src": "images/Ecosystem/CashID.png"
+  },
+  "titleClass": "text-break",
+  "textWrapClass": "flex-grow-1",
+  "rowClass": "d-flex flex-sm-row flex-column justify-content-between p-md-1",
+  "headerFlex": true,
+  "description": "An open identification protocol that allows users to sign in to web pages using their Bitcoin Cash keys as login credentials.",
+  "credit": "Jonathan Silverblood",
+  "primary": {
+    "href": "https://github.com/mainnet-pat/wc2-bch-bcr",
+    "ariaLabel": "link to Github",
+    "className": "btn btn-lg btn-primary align-self-center ms-sm-3 mt-3 mt-sm-0 fs-3",
+    "icon": "bi bi-github"
+  },
+  "links": [
+    {
+      "href": "https://gitlab.com/cashid/protocol-specification",
+      "className": "fs-5r text-secondary me-2",
+      "ariaLabel": "link to Gitlab",
+      "icon": "bi bi-gitlab"
+    }
+  ]
+}
