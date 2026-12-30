@@ -8,10 +8,16 @@ Cards are stored as one JSON file per project in `data/cards/`. The page loads t
 ### How to add a card
 1. Create `data/cards/<slug>.json`. Use a short lowercase slug that matches the `id` field, for example `data/cards/lendr.json`.
 2. Add the logo under `images/Ecosystem/`. Keep the logo **under 10 KB**.
-3. Run `python3 scripts/build-ecosystem.py` to validate the card files and rebuild `data/ecosystem.json`.
-4. Commit the new card file, the logo, and the updated `data/ecosystem.json`. The site deploy copies the repo as-is and does not run a build step.
+3. Commit only the card file and the logo. Do not edit or commit `data/ecosystem.json`.
+
+Pull requests validate the card files and confirm that the build succeeds. A stale or unchanged `data/ecosystem.json` does not fail a PR. After the change lands on `main`, the GitHub Action rebuilds `data/ecosystem.json` and commits it back to `main` when the compiled file changed.
 
 Card files need no ordering or grouping fields. The build sorts every card alphabetically by name (case-insensitive, natural sort so numbers order sensibly) across the whole page. Category filter buttons handle grouping.
+
+### Repository settings for the compile Action
+- In **Settings → Actions → General → Workflow permissions**, enable **Read and write permissions**.
+- If `main` is protected, allow the GitHub Actions bot to push the compiled `data/ecosystem.json` commit.
+- The site deploy copies the repo as-is through `.cpanel.yml` and does not run a build step. Deploy only after that bot commit is on `main`, so `public_html` receives the updated `data/ecosystem.json`.
 
 ### Card content rules
 - Never name people in descriptions. Credit belongs only in the header badge, and aliases are preferred.
